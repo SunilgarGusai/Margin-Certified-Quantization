@@ -1,0 +1,372 @@
+[
+  {
+    "key": "hanna",
+    "doi": "10.1109/JSAIT.2020.2986467",
+    "title": "On Distributed Quantization for Classification",
+    "authors": [
+      "Osama A. Hanna",
+      "Yahya H. Ezzeldin",
+      "Tara Sadjadpour",
+      "Christina Fragouli",
+      "Suhas Diggavi"
+    ],
+    "year": 2020,
+    "journal": "IEEE Journal on Selected Areas in Information Theory",
+    "volume": "1",
+    "issue": "1",
+    "pages": "237-249",
+    "article": null,
+    "kind": "journal-article"
+  },
+  {
+    "key": "lan",
+    "doi": "10.1109/TWC.2022.3221778",
+    "title": "Progressive Feature Transmission for Split Classification at the Wireless Edge",
+    "authors": [
+      "Qiao Lan",
+      "Qunsong Zeng",
+      "Petar Popovski",
+      "Deniz Gündüz",
+      "Kaibin Huang"
+    ],
+    "year": 2023,
+    "journal": "IEEE Transactions on Wireless Communications",
+    "volume": "22",
+    "issue": "6",
+    "pages": "3837-3852",
+    "article": null,
+    "kind": "journal-article"
+  },
+  {
+    "key": "discriminability",
+    "doi": "10.3390/app16178886",
+    "title": "Discriminability-Aware Symmetric Bit-Wise Feature Encoding for Resource-Constrained IoT Traffic Classification",
+    "authors": [
+      "Yichen Gu",
+      "Li Shen"
+    ],
+    "year": 2026,
+    "journal": "Applied Sciences",
+    "volume": "16",
+    "issue": "17",
+    "pages": "8886",
+    "article": null,
+    "kind": "journal-article"
+  },
+  {
+    "key": "drybean",
+    "doi": "10.1016/j.compag.2020.105507",
+    "title": "Multiclass classification of dry beans using computer vision and machine learning techniques",
+    "authors": [
+      "Murat Koklu",
+      "Ilker Ali Ozkan"
+    ],
+    "year": 2020,
+    "journal": "Computers and Electronics in Agriculture",
+    "volume": "174",
+    "issue": null,
+    "pages": "105507",
+    "article": "105507",
+    "kind": "journal-article"
+  },
+  {
+    "key": "uci",
+    "doi": "10.24432/C50S4B",
+    "title": "Dry Bean",
+    "authors": [
+      "Murat Koklu",
+      "Ilker Ali Özkan"
+    ],
+    "year": 2020,
+    "publisher": "UCI Machine Learning Repository",
+    "version": null,
+    "kind": "dataset",
+    "source": "https://archive-beta.ics.uci.edu/dataset/602/dry%2Bbean%2Bdataset"
+  },
+  {
+    "key": "sklearn",
+    "doi": null,
+    "title": "Scikit-learn: Machine Learning in Python",
+    "authors": [
+      "Fabian Pedregosa",
+      "Gaël Varoquaux",
+      "Alexandre Gramfort",
+      "Vincent Michel",
+      "Bertrand Thirion",
+      "Olivier Grisel",
+      "Mathieu Blondel",
+      "Peter Prettenhofer",
+      "Ron Weiss",
+      "Vincent Dubourg",
+      "Jake Vanderplas",
+      "Alexandre Passos",
+      "David Cournapeau",
+      "Matthieu Brucher",
+      "Matthieu Perrot",
+      "Édouard Duchesnay"
+    ],
+    "year": 2011,
+    "journal": "Journal of Machine Learning Research",
+    "volume": "12",
+    "issue": "85",
+    "pages": "2825-2830",
+    "kind": "journal-article",
+    "source": "https://www.jmlr.org/beta/papers/v12/pedregosa11a.html"
+  },
+  {
+    "key": "gray",
+    "doi": "10.1109/18.720541",
+    "title": "Quantization",
+    "authors": [
+      "R.M. Gray",
+      "D.L. Neuhoff"
+    ],
+    "year": 1998,
+    "venue": "IEEE Transactions on Information Theory",
+    "publisher": "Institute of Electrical and Electronics Engineers (IEEE)",
+    "volume": "44",
+    "issue": "6",
+    "pages": "2325-2383",
+    "article": null,
+    "kind": "journal-article",
+    "url": "https://doi.org/10.1109/18.720541"
+  },
+  {
+    "key": "lloyd",
+    "doi": "10.1109/tit.1982.1056489",
+    "title": "Least squares quantization in PCM",
+    "authors": [
+      "S. Lloyd"
+    ],
+    "year": 1982,
+    "venue": "IEEE Transactions on Information Theory",
+    "publisher": "Institute of Electrical and Electronics Engineers (IEEE)",
+    "volume": "28",
+    "issue": "2",
+    "pages": "129-137",
+    "article": null,
+    "kind": "journal-article",
+    "url": "https://doi.org/10.1109/tit.1982.1056489"
+  },
+  {
+    "key": "max",
+    "doi": "10.1109/tit.1960.1057548",
+    "title": "Quantizing for minimum distortion",
+    "authors": [
+      "J. Max"
+    ],
+    "year": 1960,
+    "venue": "IEEE Transactions on Information Theory",
+    "publisher": "Institute of Electrical and Electronics Engineers (IEEE)",
+    "volume": "6",
+    "issue": "1",
+    "pages": "7-12",
+    "article": null,
+    "kind": "journal-article",
+    "url": "https://doi.org/10.1109/tit.1960.1057548"
+  },
+  {
+    "key": "quantdeep",
+    "doi": "10.1109/cvpr.2018.00286",
+    "title": "Quantization and Training of Neural Networks for Efficient Integer-Arithmetic-Only Inference",
+    "authors": [
+      "Benoit Jacob",
+      "Skirmantas Kligys",
+      "Bo Chen",
+      "Menglong Zhu",
+      "Matthew Tang",
+      "Andrew Howard",
+      "Hartwig Adam",
+      "Dmitry Kalenichenko"
+    ],
+    "year": 2018,
+    "venue": "2018 IEEE/CVF Conference on Computer Vision and Pattern Recognition",
+    "publisher": "IEEE",
+    "volume": null,
+    "issue": null,
+    "pages": "2704-2713",
+    "article": null,
+    "kind": "proceedings-article",
+    "url": "https://doi.org/10.1109/cvpr.2018.00286"
+  },
+  {
+    "key": "survey",
+    "doi": "10.1109/jproc.2019.2918951",
+    "title": "Edge Intelligence: Paving the Last Mile of Artificial Intelligence With Edge Computing",
+    "authors": [
+      "Zhi Zhou",
+      "Xu Chen",
+      "En Li",
+      "Liekang Zeng",
+      "Ke Luo",
+      "Junshan Zhang"
+    ],
+    "year": 2019,
+    "venue": "Proceedings of the IEEE",
+    "publisher": "Institute of Electrical and Electronics Engineers (IEEE)",
+    "volume": "107",
+    "issue": "8",
+    "pages": "1738-1762",
+    "article": null,
+    "kind": "journal-article",
+    "url": "https://doi.org/10.1109/jproc.2019.2918951"
+  },
+  {
+    "key": "task",
+    "doi": "10.1109/jsac.2021.3126087",
+    "title": "Learning Task-Oriented Communication for Edge Inference: An Information Bottleneck Approach",
+    "authors": [
+      "Jiawei Shao",
+      "Yuyi Mao",
+      "Jun Zhang"
+    ],
+    "year": 2022,
+    "venue": "IEEE Journal on Selected Areas in Communications",
+    "volume": "40",
+    "issue": "1",
+    "pages": "197-211",
+    "article": null,
+    "kind": "journal-article",
+    "url": "https://doi.org/10.1109/jsac.2021.3126087"
+  },
+  {
+    "key": "tradeoff",
+    "doi": "10.1109/mcom.001.2000373",
+    "title": "Communication-Computation Trade-off in Resource-Constrained Edge Inference",
+    "authors": [
+      "Jiawei Shao",
+      "Jun Zhang"
+    ],
+    "year": 2020,
+    "venue": "IEEE Communications Magazine",
+    "publisher": "Institute of Electrical and Electronics Engineers (IEEE)",
+    "volume": "58",
+    "issue": "12",
+    "pages": "20-26",
+    "article": null,
+    "kind": "journal-article",
+    "url": "https://doi.org/10.1109/mcom.001.2000373"
+  },
+  {
+    "key": "bottleneck",
+    "doi": "10.1109/iccworkshops49005.2020.9145068",
+    "title": "BottleNet++: An End-to-End Approach for Feature Compression in Device-Edge Co-Inference Systems",
+    "authors": [
+      "Jiawei Shao",
+      "Jun Zhang"
+    ],
+    "year": 2020,
+    "venue": "2020 IEEE International Conference on Communications Workshops (ICC Workshops)",
+    "publisher": "IEEE",
+    "volume": null,
+    "issue": null,
+    "pages": "1-6",
+    "article": null,
+    "kind": "proceedings-article",
+    "url": "https://doi.org/10.1109/iccworkshops49005.2020.9145068"
+  },
+  {
+    "key": "progressedge",
+    "doi": "10.1109/spawc51304.2022.9834000",
+    "title": "Progressive Transmission of High-Dimensional Data Features for Inference at the Network Edge",
+    "authors": [
+      "Qiao Lan",
+      "Qunsong Zeng",
+      "Petar Popovski",
+      "Deniz Gunduz",
+      "Kaibin Huang"
+    ],
+    "year": 2022,
+    "venue": "2022 IEEE 23rd International Workshop on Signal Processing Advances in Wireless Communication (SPAWC)",
+    "publisher": "IEEE",
+    "volume": null,
+    "issue": null,
+    "pages": "1-5",
+    "article": null,
+    "kind": "proceedings-article",
+    "url": "https://doi.org/10.1109/spawc51304.2022.9834000"
+  },
+  {
+    "key": "chow",
+    "doi": "10.1109/tit.1970.1054406",
+    "title": "On optimum recognition error and reject tradeoff",
+    "authors": [
+      "C. Chow"
+    ],
+    "year": 1970,
+    "venue": "IEEE Transactions on Information Theory",
+    "publisher": "Institute of Electrical and Electronics Engineers (IEEE)",
+    "volume": "16",
+    "issue": "1",
+    "pages": "41-46",
+    "article": null,
+    "kind": "journal-article",
+    "url": "https://doi.org/10.1109/tit.1970.1054406"
+  },
+  {
+    "key": "selective",
+    "title": "SelectiveNet: A Deep Neural Network with an Integrated Reject Option",
+    "authors": [
+      "Yonatan Geifman",
+      "Ran El-Yaniv"
+    ],
+    "year": 2019,
+    "venue": "Proceedings of the 36th International Conference on Machine Learning, PMLR",
+    "volume": "97",
+    "pages": "2151-2159",
+    "url": "https://proceedings.mlr.press/v97/geifman19a.html",
+    "kind": "proceedings-article"
+  },
+  {
+    "key": "cert",
+    "title": "Provable Defenses against Adversarial Examples via the Convex Outer Adversarial Polytope",
+    "authors": [
+      "Eric Wong",
+      "Zico Kolter"
+    ],
+    "year": 2018,
+    "venue": "Proceedings of the 35th International Conference on Machine Learning, PMLR",
+    "volume": "80",
+    "pages": "5286-5295",
+    "url": "https://proceedings.mlr.press/v80/wong18a.html",
+    "kind": "proceedings-article"
+  },
+  {
+    "key": "ibp",
+    "doi": "10.1609/aaai.v37i12.26747",
+    "title": "Quantization-Aware Interval Bound Propagation for Training Certifiably Robust Quantized Neural Networks",
+    "authors": [
+      "Mathias Lechner",
+      "Đorđe Žikelić",
+      "Krishnendu Chatterjee",
+      "Thomas A. Henzinger",
+      "Daniela Rus"
+    ],
+    "year": 2023,
+    "venue": "Proceedings of the AAAI Conference on Artificial Intelligence",
+    "volume": "37",
+    "issue": "12",
+    "pages": "14964-14973",
+    "article": null,
+    "kind": "journal-article",
+    "url": "https://doi.org/10.1609/aaai.v37i12.26747"
+  },
+  {
+    "key": "linear",
+    "doi": "10.1007/bf00994018",
+    "title": "Support-vector networks",
+    "authors": [
+      "Corinna Cortes",
+      "Vladimir Vapnik"
+    ],
+    "year": 1995,
+    "venue": "Machine Learning",
+    "publisher": "Springer Science and Business Media LLC",
+    "volume": "20",
+    "issue": "3",
+    "pages": "273-297",
+    "article": null,
+    "kind": "journal-article",
+    "url": "https://doi.org/10.1007/bf00994018"
+  }
+]

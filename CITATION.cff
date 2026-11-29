@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "Cite this research software using the repository URL and commit identifier."
+title: "Certified Progressive Feature Quantization"
+authors:
+  - family-names: Gusai
+    given-names: Sunilgar
+version: "1.0.0"
+repository-code: "https://github.com/SunilgarGusai/Margin-Certified-Quantization"

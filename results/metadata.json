@@ -1,0 +1,35 @@
+{
+  "datasets": {
+    "digits": {
+      "n": 1797,
+      "d": 64,
+      "source": "sklearn-1.9.0"
+    },
+    "wine": {
+      "n": 178,
+      "d": 13,
+      "source": "sklearn-1.9.0"
+    },
+    "breast_cancer": {
+      "n": 569,
+      "d": 30,
+      "source": "sklearn-1.9.0"
+    },
+    "dry_bean": {
+      "n": 13611,
+      "d": 16,
+      "source": "0a64eff5be87f48c3dbbfc0a12a56c5d5b5167ef8e61cd45d69b3e7c7130c06f"
+    }
+  },
+  "sklearn": "1.9.0",
+  "rows": 1680,
+  "greedy_exhaustive_tests": 30,
+  "certificate_violations": 0,
+  "seeds": [
+    11,
+    23,
+    37,
+    53,
+    71
+  ]
+}

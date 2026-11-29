@@ -1,0 +1,641 @@
+dataset,seed,model,budget,policy,bits
+digits,11,LogisticRegression,2,uniform,2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2
+digits,11,LogisticRegression,2,weight_range,1 2 2 3 3 2 3 2 2 3 2 2 2 1 2 2 2 2 2 3 2 3 2 3 3 2 2 2 2 2 2 1 1 2 1 2 2 1 3 1 1 3 2 3 2 2 2 2 1 2 1 2 2 2 1 3 1 2 2 2 2 2 2 2
+digits,11,LogisticRegression,2,margin,1 2 2 2 2 2 3 2 2 3 2 2 2 1 2 2 2 2 2 2 2 3 2 2 2 2 2 3 2 2 3 1 1 2 1 2 2 2 3 1 1 3 3 3 2 2 2 2 1 2 1 2 2 2 2 3 1 2 2 2 2 2 2 2
+digits,11,LogisticRegression,2,receiver_search,1 2 2 3 3 2 3 2 1 2 2 1 2 1 2 1 2 2 2 2 2 2 2 3 3 2 2 2 1 2 3 1 1 1 1 1 3 2 4 1 1 3 1 3 3 1 2 2 1 3 2 2 2 3 2 3 2 3 1 3 1 3 2 2
+digits,11,LogisticRegression,3,uniform,3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3
+digits,11,LogisticRegression,3,weight_range,1 3 3 4 4 3 4 3 3 4 3 3 3 2 3 3 3 3 3 4 3 4 4 4 4 3 4 4 3 3 4 1 1 3 3 3 3 3 4 1 1 4 3 4 3 3 3 3 1 3 2 3 3 3 3 4 1 3 3 3 3 3 3 3
+digits,11,LogisticRegression,3,margin,1 3 3 3 4 3 4 3 3 4 3 3 3 2 3 3 3 3 3 4 3 4 3 4 3 3 3 4 3 3 4 1 1 3 3 3 3 3 4 1 1 4 4 4 3 3 4 3 1 3 2 3 3 3 3 4 1 4 3 3 3 3 3 4
+digits,11,LogisticRegression,3,receiver_search,1 4 3 4 4 3 3 3 3 4 3 3 3 3 3 3 3 3 3 4 3 4 4 4 3 3 4 4 3 3 4 1 1 3 3 3 3 3 4 1 1 4 3 4 3 3 3 3 1 3 2 3 4 3 3 4 1 3 3 3 3 2 3 3
+digits,11,LogisticRegression,4,uniform,4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4
+digits,11,LogisticRegression,4,weight_range,1 4 4 5 5 4 5 4 4 5 4 4 4 3 4 4 5 4 4 5 4 5 5 5 5 4 5 5 4 4 5 1 1 4 4 4 4 4 5 1 2 5 4 5 4 4 4 4 2 4 4 4 4 4 4 5 2 5 4 4 4 4 4 5
+digits,11,LogisticRegression,4,margin,1 4 4 5 5 4 5 4 4 5 4 4 5 3 4 4 4 4 4 5 4 5 4 5 4 4 5 5 4 4 5 1 1 4 4 4 4 4 5 1 2 5 5 5 4 4 5 4 2 4 4 4 4 4 4 5 2 5 4 4 4 4 4 5
+digits,11,LogisticRegression,4,receiver_search,1 4 4 6 5 4 5 5 4 5 4 4 4 3 4 4 5 4 4 5 3 5 5 5 5 4 5 5 4 4 5 1 1 4 4 4 4 4 5 1 2 5 4 5 4 4 4 4 2 4 4 4 4 4 4 5 2 4 4 4 4 4 4 5
+digits,11,LogisticRegression,6,uniform,6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6
+digits,11,LogisticRegression,6,weight_range,1 6 6 7 7 6 7 7 7 7 6 6 6 6 6 6 7 6 6 7 6 7 7 7 7 7 7 7 6 6 7 3 1 6 6 6 6 6 7 1 4 7 6 7 6 6 6 6 4 7 6 6 6 6 6 8 4 7 6 6 6 6 6 7
+digits,11,LogisticRegression,6,margin,1 6 6 7 7 6 7 7 6 7 6 6 7 6 6 6 6 6 6 7 6 7 7 7 7 6 7 7 6 6 7 3 1 6 6 6 6 6 7 1 4 7 7 7 6 6 7 6 4 7 6 7 6 6 6 7 4 7 6 6 6 6 6 7
+digits,11,LogisticRegression,6,receiver_search,1 6 7 7 7 6 7 7 7 7 6 6 6 6 6 6 7 6 6 6 6 6 6 7 7 7 7 7 6 7 7 3 1 6 6 6 6 6 7 1 4 7 7 7 6 6 6 6 4 6 6 7 6 6 6 7 4 7 7 6 6 6 6 7
+digits,11,LinearSVC,2,uniform,2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2
+digits,11,LinearSVC,2,weight_range,1 2 2 2 2 2 3 4 2 2 2 2 2 1 3 2 2 1 2 2 2 2 3 4 3 2 2 2 1 1 2 2 1 2 1 2 1 1 2 1 3 3 2 2 2 2 2 4 2 2 1 1 2 2 2 3 2 3 2 1 2 1 2 2
+digits,11,LinearSVC,2,margin,1 2 2 2 2 2 2 4 2 2 2 2 2 2 2 2 2 1 2 2 2 2 2 4 3 2 2 2 2 1 2 2 1 2 1 2 2 1 2 1 3 3 2 2 2 2 2 4 2 2 1 1 2 2 2 3 2 3 2 1 2 1 2 2
+digits,11,LinearSVC,2,receiver_search,1 2 2 2 2 2 3 4 2 2 2 2 2 1 3 2 2 1 2 2 2 2 3 4 3 2 2 2 1 1 2 2 1 2 1 2 1 1 2 1 3 3 2 2 2 2 2 4 2 2 1 1 2 2 2 3 2 3 2 1 2 1 2 2
+digits,11,LinearSVC,3,uniform,3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3
+digits,11,LinearSVC,3,weight_range,1 3 3 3 3 3 4 5 3 3 3 3 3 3 4 3 3 2 3 3 3 4 4 5 4 3 3 3 2 2 3 3 1 3 2 3 2 2 3 1 4 4 3 4 3 3 3 5 3 3 2 2 3 3 3 4 3 4 3 2 3 2 3 3
+digits,11,LinearSVC,3,margin,1 3 4 3 3 3 3 5 3 3 3 3 3 3 3 3 3 2 3 3 3 3 3 5 4 3 3 3 3 2 4 3 1 3 3 3 3 2 3 1 4 4 3 3 3 3 3 5 3 3 2 2 3 3 3 4 3 4 3 2 3 2 3 3
+digits,11,LinearSVC,3,receiver_search,1 3 3 3 3 3 3 4 3 3 3 3 3 3 3 3 3 2 3 3 4 3 3 5 4 3 3 3 2 4 4 3 1 2 3 3 3 2 3 1 5 4 3 3 3 3 3 5 3 3 2 2 3 3 2 4 3 4 3 2 3 3 3 3
+digits,11,LinearSVC,4,uniform,4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4
+digits,11,LinearSVC,4,weight_range,1 4 4 4 4 4 5 6 4 5 4 4 4 4 5 4 4 3 4 4 4 5 5 6 5 4 4 4 4 3 4 4 1 4 3 4 3 3 4 1 5 5 4 5 4 4 4 6 4 4 3 3 4 4 4 5 4 5 5 3 4 3 4 4
+digits,11,LinearSVC,4,margin,1 4 5 4 4 4 4 6 4 5 4 4 4 4 4 4 4 4 4 4 4 4 4 6 5 4 4 4 4 3 5 4 1 4 4 4 4 3 4 1 5 5 4 5 4 4 4 6 4 4 3 3 4 4 4 5 4 5 4 3 4 3 4 4
+digits,11,LinearSVC,4,receiver_search,1 4 5 4 4 4 4 6 4 5 4 4 4 4 4 4 5 4 4 4 4 4 4 6 5 4 4 4 4 3 5 4 1 4 4 4 4 3 4 1 5 5 4 5 4 4 4 6 4 4 2 3 3 4 4 6 4 5 4 3 4 3 4 4
+digits,11,LinearSVC,6,uniform,6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6
+digits,11,LinearSVC,6,weight_range,1 6 7 6 6 6 7 8 6 7 6 6 6 6 7 6 6 6 6 6 6 7 7 8 7 6 6 6 6 5 6 7 1 6 6 6 6 5 6 1 7 7 6 7 6 6 6 8 6 6 5 6 6 6 6 7 6 7 7 5 6 5 6 6
+digits,11,LinearSVC,6,margin,1 6 7 7 6 6 7 8 6 7 6 6 6 6 7 6 6 6 6 6 6 7 7 8 7 6 6 6 6 5 7 7 1 6 6 6 6 5 6 1 7 7 6 7 6 6 6 8 6 6 5 5 6 6 6 7 6 7 6 5 6 5 6 6
+digits,11,LinearSVC,6,receiver_search,1 7 7 6 6 6 7 8 6 7 6 6 6 6 7 6 6 6 6 6 6 7 7 7 7 6 6 6 6 5 6 7 1 6 6 6 6 5 6 1 7 7 6 7 6 6 6 8 6 6 5 6 6 6 6 7 6 7 7 5 6 5 6 6
+digits,23,LogisticRegression,2,uniform,2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2
+digits,23,LogisticRegression,2,weight_range,1 3 2 2 3 2 2 3 2 2 2 1 2 2 1 2 1 2 2 3 2 3 3 3 3 2 2 2 2 2 3 1 1 2 1 1 2 1 3 1 1 3 2 2 2 2 2 2 1 2 2 2 2 2 1 3 1 3 2 2 2 2 2 3
+digits,23,LogisticRegression,2,margin,1 3 1 2 3 2 2 3 2 3 2 1 3 2 1 2 1 2 2 2 2 2 2 2 2 2 2 2 2 2 3 1 1 2 2 2 2 1 3 1 1 3 2 3 2 2 2 2 1 3 2 2 2 2 2 3 1 3 2 2 1 2 2 3
+digits,23,LogisticRegression,2,receiver_search,1 2 1 2 3 3 3 2 2 1 2 1 3 2 3 1 1 3 2 3 1 2 3 1 2 3 2 2 2 2 3 1 1 2 1 2 3 2 3 1 1 3 1 2 3 2 2 2 1 2 2 2 1 3 2 2 1 2 2 3 2 2 2 3
+digits,23,LogisticRegression,3,uniform,3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3
+digits,23,LogisticRegression,3,weight_range,1 4 3 3 4 3 3 4 3 4 3 2 3 3 2 3 2 3 3 4 3 4 4 4 4 3 3 3 3 3 4 1 1 3 3 3 3 3 4 1 1 4 3 4 3 3 3 4 1 3 3 3 3 3 3 4 1 4 3 3 3 3 3 4
+digits,23,LogisticRegression,3,margin,1 4 2 3 4 3 4 4 3 4 3 2 4 3 3 3 2 3 3 4 3 4 3 3 3 3 3 3 3 3 4 1 1 4 3 3 3 2 4 1 1 4 4 4 3 3 3 3 1 4 3 4 3 3 3 4 1 4 3 3 2 3 3 4
+digits,23,LogisticRegression,3,receiver_search,1 4 2 3 4 3 4 4 3 4 3 2 4 3 3 3 2 3 3 4 3 4 3 3 3 3 3 3 3 3 4 1 1 4 3 3 3 2 4 1 1 4 4 4 3 3 3 3 1 4 3 4 3 4 3 4 1 4 3 2 2 3 3 4
+digits,23,LogisticRegression,4,uniform,4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4
+digits,23,LogisticRegression,4,weight_range,1 5 4 4 5 4 5 5 4 5 4 3 4 4 4 4 3 4 4 5 4 5 5 5 5 4 4 4 4 4 5 1 1 4 4 4 4 4 5 1 2 5 4 5 4 4 4 5 2 5 4 5 4 4 4 5 2 5 4 4 4 4 4 5
+digits,23,LogisticRegression,4,margin,1 5 3 4 5 4 5 5 4 5 4 3 5 4 4 4 3 4 4 5 5 5 4 4 4 5 4 5 4 4 5 1 1 5 4 4 4 3 5 1 2 5 5 5 4 4 4 4 2 5 4 5 4 4 4 5 2 5 4 4 4 4 4 5
+digits,23,LogisticRegression,4,receiver_search,1 4 3 4 5 4 4 5 4 5 4 3 5 4 4 4 3 4 4 5 5 5 4 4 4 5 4 5 5 5 5 1 1 5 4 4 4 3 5 1 3 5 5 4 4 4 4 4 2 5 4 5 4 4 4 5 2 5 4 4 4 4 4 5
+digits,23,LogisticRegression,6,uniform,6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6
+digits,23,LogisticRegression,6,weight_range,1 7 6 6 7 6 7 7 6 7 6 5 7 6 6 6 5 6 6 7 7 7 7 7 7 6 6 6 6 7 7 3 1 6 6 6 6 6 7 1 4 7 7 7 6 6 6 7 5 7 6 7 6 6 6 7 5 7 6 6 6 6 6 7
+digits,23,LogisticRegression,6,margin,1 7 6 6 7 7 7 7 6 7 6 6 7 6 6 6 5 6 7 7 7 7 6 6 7 7 6 7 6 6 7 3 1 7 6 6 6 5 7 1 4 7 7 7 6 6 6 6 4 7 6 7 6 6 6 8 4 7 6 6 6 6 6 7
+digits,23,LogisticRegression,6,receiver_search,1 7 6 6 7 6 6 7 6 7 6 5 7 6 6 6 5 6 6 7 7 7 6 6 7 6 6 7 6 7 6 3 1 7 6 6 6 5 7 1 5 7 7 7 6 6 6 7 5 7 7 8 6 6 6 8 4 7 6 6 6 6 6 7
+digits,23,LinearSVC,2,uniform,2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2
+digits,23,LinearSVC,2,weight_range,1 3 1 1 2 2 2 4 2 3 2 1 2 2 2 2 2 2 2 2 2 2 2 4 3 2 1 2 1 2 3 2 1 2 2 2 1 1 3 1 3 3 2 2 2 2 3 3 2 2 1 2 2 2 2 3 2 3 2 1 1 1 1 2
+digits,23,LinearSVC,2,margin,1 3 1 2 2 2 2 4 2 3 2 1 2 1 2 2 2 2 2 2 2 2 2 4 3 2 1 2 1 2 3 2 1 2 1 2 1 1 2 1 3 3 2 2 2 2 2 3 2 2 2 2 2 2 2 3 2 2 2 1 2 2 1 3
+digits,23,LinearSVC,2,receiver_search,1 3 1 1 2 2 2 4 2 3 2 1 2 2 2 2 2 2 2 2 2 2 2 4 3 2 1 2 1 2 3 2 1 2 2 2 1 1 3 1 3 3 2 2 2 2 3 3 2 2 1 2 2 2 2 3 2 3 2 1 1 1 1 2
+digits,23,LinearSVC,3,uniform,3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3
+digits,23,LinearSVC,3,weight_range,1 4 3 2 3 3 3 5 3 4 3 2 3 3 3 3 3 3 3 3 3 3 4 5 4 3 2 3 2 3 4 3 1 3 3 3 2 2 4 1 4 4 3 3 3 3 4 4 3 3 2 3 3 3 3 4 3 4 3 2 2 2 2 4
+digits,23,LinearSVC,3,margin,1 4 2 3 3 3 3 5 3 4 3 2 3 2 3 3 3 3 3 3 3 3 3 5 4 3 2 3 2 3 4 3 1 3 2 3 2 2 4 1 4 4 3 4 3 3 3 4 3 3 3 3 3 3 3 4 3 4 3 2 3 3 2 4
+digits,23,LinearSVC,3,receiver_search,1 4 3 2 2 3 3 4 3 4 3 2 3 3 3 3 3 3 3 2 3 3 3 5 4 3 3 3 2 3 4 3 1 3 3 3 3 2 4 1 4 4 3 3 4 3 4 4 3 3 2 3 3 3 3 4 3 4 3 2 2 3 2 4
+digits,23,LinearSVC,4,uniform,4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4
+digits,23,LinearSVC,4,weight_range,1 5 4 3 4 4 4 6 4 5 4 3 4 4 4 4 4 5 4 4 4 4 5 6 5 4 3 4 3 4 5 4 1 4 4 4 3 3 5 1 5 5 4 5 4 4 5 5 4 4 3 4 4 4 4 5 4 5 4 3 4 3 3 5
+digits,23,LinearSVC,4,margin,1 5 3 4 4 4 4 6 4 5 4 3 4 4 4 4 5 4 4 4 4 4 4 6 5 4 3 4 3 4 5 4 1 4 3 4 3 3 5 1 5 5 4 5 4 4 4 5 4 4 4 4 4 4 4 6 4 5 4 3 4 4 3 5
+digits,23,LinearSVC,4,receiver_search,1 5 3 4 4 4 4 6 4 5 4 3 4 4 4 4 5 4 4 4 4 4 4 6 5 4 3 5 3 4 5 4 1 4 3 4 4 3 4 1 5 5 4 5 4 4 4 5 4 4 4 4 4 4 4 5 4 5 4 3 3 4 4 5
+digits,23,LinearSVC,6,uniform,6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6
+digits,23,LinearSVC,6,weight_range,1 7 6 5 6 6 7 8 6 7 6 5 6 6 6 6 6 7 6 6 6 7 7 8 7 6 6 6 5 6 7 6 1 6 6 6 5 5 7 1 7 7 6 7 6 6 7 7 6 6 5 6 6 6 6 8 6 7 6 5 6 6 6 7
+digits,23,LinearSVC,6,margin,1 7 5 6 6 6 6 8 6 7 6 5 6 6 6 6 7 6 6 6 6 6 6 8 7 6 6 6 6 6 7 6 1 7 6 6 6 5 7 1 7 7 6 7 6 6 6 7 6 6 6 6 6 6 6 8 6 7 6 5 6 6 6 7
+digits,23,LinearSVC,6,receiver_search,1 7 6 6 6 6 7 8 6 7 6 5 6 6 6 6 6 7 6 6 6 7 6 8 7 7 5 6 6 6 7 7 1 6 6 6 5 5 6 1 7 7 6 7 6 6 6 7 6 6 5 6 6 6 6 8 6 7 6 6 6 6 6 6
+digits,37,LogisticRegression,2,uniform,2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2
+digits,37,LogisticRegression,2,weight_range,1 2 2 2 2 2 2 2 2 3 2 1 2 2 2 2 3 2 2 3 2 3 3 2 3 1 2 2 2 2 2 2 1 2 1 2 2 1 3 1 1 3 2 3 2 2 2 2 1 2 2 2 2 2 2 3 1 2 2 2 2 2 2 2
+digits,37,LogisticRegression,2,margin,1 2 2 2 3 2 2 2 3 3 2 2 2 2 2 2 3 2 2 2 2 3 2 1 2 2 2 2 2 2 3 1 1 2 2 2 2 1 3 1 1 2 2 3 2 2 2 2 1 2 1 2 2 2 2 3 1 3 2 2 2 2 2 2
+digits,37,LogisticRegression,2,receiver_search,1 2 2 2 3 1 2 3 3 3 3 2 1 2 2 2 3 2 1 2 2 2 2 1 2 2 4 4 1 1 2 1 1 2 2 1 1 2 3 1 1 2 1 2 2 4 2 2 1 1 1 3 2 2 2 3 1 3 2 2 2 3 3 2
+digits,37,LogisticRegression,3,uniform,3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3
+digits,37,LogisticRegression,3,weight_range,1 3 3 3 4 3 4 3 3 4 3 3 3 3 3 3 4 3 3 4 3 4 4 3 4 3 3 3 3 3 3 3 1 3 2 3 3 2 4 1 1 4 3 4 3 3 3 3 1 3 3 3 3 3 3 4 1 4 3 3 3 3 3 4
+digits,37,LogisticRegression,3,margin,1 3 3 3 4 3 3 3 4 4 3 3 4 3 3 3 4 3 3 4 3 4 3 2 3 3 4 3 3 3 4 2 1 3 3 3 3 2 4 1 1 3 4 4 3 3 3 3 1 4 2 3 3 3 3 4 1 4 3 3 3 3 3 4
+digits,37,LogisticRegression,3,receiver_search,1 3 3 3 3 3 4 3 4 4 3 3 3 3 3 3 4 3 3 4 3 4 4 2 4 3 3 3 3 3 3 3 1 3 2 4 3 2 4 1 1 4 3 4 3 3 3 2 1 4 3 3 3 3 3 4 1 4 3 3 3 3 3 4
+digits,37,LogisticRegression,4,uniform,4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4
+digits,37,LogisticRegression,4,weight_range,1 4 4 4 5 4 5 4 4 5 4 4 4 4 4 4 5 4 4 5 4 5 5 4 5 4 4 5 4 4 5 4 1 4 4 4 4 4 5 1 2 5 4 5 4 4 4 5 1 4 4 4 4 4 4 5 1 5 4 4 4 4 4 5
+digits,37,LogisticRegression,4,margin,1 4 4 4 5 4 5 4 5 5 4 4 5 4 4 4 5 4 4 5 4 5 5 3 4 4 5 5 4 4 5 3 1 4 4 4 4 4 5 1 1 5 5 5 4 4 4 4 1 5 4 4 4 4 4 5 1 5 4 4 4 4 4 5
+digits,37,LogisticRegression,4,receiver_search,1 4 4 4 5 4 5 4 5 5 4 4 5 5 4 4 5 4 4 5 4 5 5 3 4 4 5 5 3 4 5 3 1 4 4 4 4 4 5 1 2 5 5 5 4 3 4 4 1 5 4 4 4 4 4 5 1 5 4 4 4 4 4 5
+digits,37,LogisticRegression,6,uniform,6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6
+digits,37,LogisticRegression,6,weight_range,1 6 6 7 7 6 7 7 7 7 6 6 7 6 6 6 7 6 6 7 6 7 7 6 7 6 6 7 6 6 7 6 1 7 6 6 6 6 7 1 4 7 7 7 6 6 6 7 3 6 6 7 6 6 6 7 1 7 6 6 6 6 7 7
+digits,37,LogisticRegression,6,margin,1 6 6 7 7 6 7 7 7 7 6 6 7 6 6 6 7 6 6 7 7 7 7 5 7 6 7 7 6 6 7 5 1 7 6 6 6 6 7 1 4 7 7 7 6 6 7 6 3 7 6 7 6 6 6 7 1 7 6 6 6 6 6 7
+digits,37,LogisticRegression,6,receiver_search,1 6 6 7 7 7 7 7 7 7 6 6 7 6 6 6 7 6 6 7 6 7 7 6 7 6 6 7 6 7 7 6 1 6 6 6 6 6 7 1 4 7 7 7 6 6 6 7 3 6 6 7 6 6 6 7 1 7 6 6 6 6 6 7
+digits,37,LinearSVC,2,uniform,2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2
+digits,37,LinearSVC,2,weight_range,1 1 2 2 2 2 2 2 2 3 1 1 2 2 2 2 3 2 1 2 2 3 2 3 3 2 2 2 1 2 2 3 1 3 2 2 1 1 3 1 2 3 3 2 2 2 2 3 2 2 2 1 2 2 2 3 1 2 2 2 2 2 2 2
+digits,37,LinearSVC,2,margin,1 2 2 2 2 2 2 2 3 3 1 1 2 2 2 2 2 1 1 2 2 3 2 4 3 2 2 2 2 2 3 3 1 2 1 2 1 1 3 1 3 3 2 2 2 1 2 3 2 2 1 2 2 2 2 3 1 2 2 1 2 2 2 3
+digits,37,LinearSVC,2,receiver_search,1 1 2 2 2 2 2 2 2 3 1 1 2 2 2 2 3 2 1 2 2 3 2 3 3 2 2 2 1 2 2 3 1 3 2 2 1 1 3 1 2 3 3 2 2 2 2 3 2 2 2 1 2 2 2 3 1 2 2 2 2 2 2 2
+digits,37,LinearSVC,3,uniform,3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3
+digits,37,LinearSVC,3,weight_range,1 2 3 3 3 3 3 3 4 4 2 2 3 3 3 3 4 3 2 4 3 4 3 4 4 3 3 3 2 3 3 4 1 4 3 3 2 1 4 1 4 4 4 4 3 3 3 4 3 3 3 2 3 3 3 4 1 3 3 3 3 3 3 4
+digits,37,LinearSVC,3,margin,1 3 3 3 3 3 3 3 4 4 2 2 3 3 3 3 3 3 2 3 3 4 3 5 4 3 3 3 3 3 4 4 1 3 2 3 2 2 4 1 4 4 3 4 3 2 3 4 3 4 2 3 3 3 3 4 1 3 3 3 3 3 3 4
+digits,37,LinearSVC,3,receiver_search,1 3 2 3 3 3 3 3 4 4 2 2 3 3 4 2 4 3 2 3 3 4 3 5 4 3 3 3 2 3 3 3 1 3 3 3 2 1 3 1 4 4 4 4 3 3 3 5 3 4 3 2 3 3 3 5 1 4 2 3 3 3 3 4
+digits,37,LinearSVC,4,uniform,4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4
+digits,37,LinearSVC,4,weight_range,1 4 4 4 4 4 4 4 5 5 3 3 4 4 4 5 5 4 3 5 4 5 4 5 5 4 4 4 3 4 5 5 1 5 4 4 3 2 5 1 5 5 5 5 4 4 4 5 4 4 4 4 4 4 4 5 1 4 4 4 4 4 4 5
+digits,37,LinearSVC,4,margin,1 4 4 4 4 4 5 4 5 5 3 3 4 4 4 4 4 4 3 4 4 5 4 6 5 4 4 4 4 4 5 5 1 4 4 4 3 3 5 1 5 5 5 5 4 4 4 5 4 5 3 4 4 4 4 5 1 4 4 4 4 4 4 5
+digits,37,LinearSVC,4,receiver_search,1 4 5 4 4 4 4 4 5 5 3 3 4 4 4 5 5 4 3 5 4 5 4 6 5 4 4 4 3 4 5 5 1 5 4 3 3 2 5 1 4 5 5 5 4 4 4 5 4 4 4 4 4 5 4 5 1 4 4 4 4 4 4 4
+digits,37,LinearSVC,6,uniform,6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6
+digits,37,LinearSVC,6,weight_range,1 6 7 6 7 6 7 6 7 7 5 6 6 6 6 7 7 6 5 7 6 7 6 8 7 6 6 6 6 6 7 7 1 7 6 6 5 5 7 1 7 7 7 7 6 6 6 7 6 7 6 6 6 6 6 7 1 6 6 6 6 6 6 7
+digits,37,LinearSVC,6,margin,1 6 6 6 6 6 7 6 7 7 6 5 6 6 6 7 7 6 6 6 6 7 6 8 7 6 6 6 6 6 7 7 1 7 6 6 5 5 7 1 7 7 7 7 6 6 6 7 7 7 6 6 6 6 6 7 1 7 6 6 6 6 6 7
+digits,37,LinearSVC,6,receiver_search,1 6 7 6 7 7 7 6 7 7 5 6 7 6 6 7 7 6 5 7 6 7 6 8 7 6 6 6 6 6 7 7 1 6 6 6 5 5 7 1 7 7 7 7 6 6 6 7 6 7 6 6 6 6 6 6 1 6 6 6 6 6 6 7
+digits,53,LogisticRegression,2,uniform,2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2
+digits,53,LogisticRegression,2,weight_range,1 2 2 3 3 2 3 2 2 2 2 2 2 1 2 2 2 1 2 3 2 3 3 3 1 2 2 2 2 2 2 1 1 2 2 2 2 2 3 1 1 3 2 3 2 2 2 2 1 2 2 2 2 2 2 3 1 2 2 2 2 2 1 2
+digits,53,LogisticRegression,2,margin,1 2 2 2 3 2 3 2 2 2 2 2 2 1 2 2 1 2 2 3 2 3 3 2 1 2 2 3 2 2 2 1 1 2 2 2 2 2 3 1 1 2 2 3 2 2 2 2 1 2 2 2 2 2 2 3 1 3 2 2 2 2 1 3
+digits,53,LogisticRegression,2,receiver_search,1 3 2 4 2 3 3 1 2 1 2 2 2 1 2 1 2 1 2 2 2 2 3 3 1 2 3 2 1 2 4 1 1 2 3 1 2 2 2 1 1 3 1 4 2 2 2 1 1 2 2 2 2 2 3 3 1 2 2 3 2 2 2 2
+digits,53,LogisticRegression,3,uniform,3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3
+digits,53,LogisticRegression,3,weight_range,1 3 3 4 4 3 4 3 3 3 3 3 3 2 3 3 3 3 3 4 3 4 4 4 1 3 3 3 3 3 4 3 1 3 3 3 3 3 4 1 1 4 3 4 3 3 3 3 1 3 3 4 3 3 3 4 1 4 3 3 3 3 3 4
+digits,53,LogisticRegression,3,margin,1 3 3 4 4 3 4 3 3 3 3 3 4 3 3 3 2 3 3 4 3 4 4 4 1 4 4 4 3 3 3 2 1 3 3 3 3 3 4 1 1 3 3 4 3 3 3 3 1 3 3 4 3 3 3 4 1 4 3 3 3 3 2 4
+digits,53,LogisticRegression,3,receiver_search,1 3 3 4 4 3 4 3 3 3 3 3 4 2 3 3 3 3 3 4 3 4 4 4 1 4 4 4 3 4 3 2 1 3 3 3 3 3 4 1 1 3 3 4 3 3 3 3 1 3 3 4 3 3 3 4 1 4 2 3 3 3 2 4
+digits,53,LogisticRegression,4,uniform,4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4
+digits,53,LogisticRegression,4,weight_range,1 4 4 5 5 4 5 5 4 4 4 4 4 3 4 4 4 4 4 5 5 5 5 5 1 4 4 5 5 4 5 4 1 4 4 4 4 4 5 1 2 5 4 5 4 4 4 4 1 5 4 5 4 4 4 6 1 5 4 4 4 4 4 5
+digits,53,LogisticRegression,4,margin,1 5 4 5 5 4 5 4 4 5 4 4 5 4 4 5 3 4 4 5 5 5 5 5 1 5 5 5 4 4 5 3 1 4 4 4 4 4 5 1 1 5 4 5 4 4 4 4 1 4 4 5 4 4 4 5 1 5 4 4 4 4 4 5
+digits,53,LogisticRegression,4,receiver_search,1 4 4 5 5 4 4 4 5 5 4 4 5 4 4 5 3 4 4 5 5 5 4 5 1 5 5 5 4 4 5 3 1 5 4 4 4 4 5 1 1 4 4 5 4 4 5 4 1 4 4 5 4 4 4 6 1 5 4 4 4 4 4 5
+digits,53,LogisticRegression,6,uniform,6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6
+digits,53,LogisticRegression,6,weight_range,1 7 6 7 7 6 7 7 6 7 6 6 7 6 6 7 6 6 6 7 7 7 7 7 1 6 7 7 7 6 7 6 1 7 6 6 6 6 7 1 4 7 7 7 6 6 6 6 3 7 6 7 6 7 6 8 1 7 6 7 6 6 6 7
+digits,53,LogisticRegression,6,margin,1 7 6 7 7 6 7 6 6 7 6 6 7 6 7 7 6 6 7 7 7 7 7 7 1 7 7 7 6 6 7 5 1 7 6 6 6 6 7 1 3 7 7 7 6 7 7 6 3 7 6 7 7 7 6 7 1 7 6 6 6 6 6 7
+digits,53,LogisticRegression,6,receiver_search,1 7 6 7 7 6 7 7 6 7 7 6 7 5 6 7 6 6 6 7 7 7 7 7 1 7 7 7 6 6 6 5 1 7 6 6 6 6 7 1 4 7 6 8 6 6 6 6 4 7 7 7 6 7 6 8 1 7 6 7 6 6 5 8
+digits,53,LinearSVC,2,uniform,2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2
+digits,53,LinearSVC,2,weight_range,1 2 2 2 2 2 2 3 2 3 2 2 2 1 2 3 2 2 2 2 2 3 2 3 1 1 2 2 2 2 2 3 1 2 1 2 1 1 3 1 2 2 2 3 2 2 2 4 2 2 2 2 2 2 2 3 1 3 2 2 2 1 1 2
+digits,53,LinearSVC,2,margin,1 2 2 2 2 2 2 3 2 3 2 2 2 1 2 3 2 2 2 2 2 2 2 3 1 2 2 2 2 1 2 3 1 2 1 2 1 1 3 1 3 2 2 3 2 2 2 3 2 2 2 2 2 2 2 3 1 3 2 2 2 2 1 2
+digits,53,LinearSVC,2,receiver_search,1 4 2 2 2 2 3 5 2 3 2 2 2 1 3 3 1 2 3 2 3 2 2 3 1 2 2 1 1 1 2 2 1 1 1 3 1 1 1 1 3 4 2 3 1 2 2 2 1 2 2 1 3 2 3 3 1 3 1 2 2 2 1 1
+digits,53,LinearSVC,3,uniform,3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3
+digits,53,LinearSVC,3,weight_range,1 3 3 3 3 3 3 4 3 4 3 3 3 2 3 4 3 3 3 3 3 4 3 5 1 3 3 3 3 3 4 4 1 3 2 3 2 2 4 1 4 3 3 4 3 3 3 5 3 4 3 3 3 3 3 4 1 4 3 3 3 2 2 3
+digits,53,LinearSVC,3,margin,1 3 3 3 3 3 3 4 3 4 3 3 3 3 3 4 3 3 3 3 3 4 3 4 1 3 3 3 3 3 3 4 1 3 2 3 3 2 4 1 4 3 3 4 3 3 3 5 3 3 3 3 3 3 3 4 1 4 3 3 3 3 2 3
+digits,53,LinearSVC,3,receiver_search,1 3 3 3 3 3 3 4 3 3 3 2 3 3 3 4 4 3 3 3 3 4 3 4 1 3 3 3 3 4 3 4 1 3 2 3 3 2 4 1 4 3 3 4 3 3 3 5 3 3 3 3 4 3 2 4 1 3 3 3 3 3 2 4
+digits,53,LinearSVC,4,uniform,4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4
+digits,53,LinearSVC,4,weight_range,1 5 4 4 4 4 4 5 4 5 4 4 4 4 4 5 4 4 4 4 4 5 5 6 1 4 4 4 4 4 5 5 1 4 4 4 3 3 5 1 5 4 4 5 4 4 4 6 4 5 4 4 4 4 4 5 1 5 4 4 4 3 4 4
+digits,53,LinearSVC,4,margin,1 5 4 4 4 4 5 5 4 5 4 4 4 4 4 5 5 4 4 4 4 5 4 5 1 4 4 4 4 4 4 5 1 4 4 4 4 3 5 1 5 4 4 5 4 4 4 6 4 4 4 4 4 4 4 5 1 5 4 4 4 4 4 4
+digits,53,LinearSVC,4,receiver_search,1 5 4 4 4 4 4 5 4 5 4 4 4 4 4 5 4 4 4 4 4 5 5 5 1 4 4 5 5 3 5 5 1 4 4 4 3 3 5 1 5 4 4 5 4 4 4 5 4 5 4 5 4 4 4 5 1 5 4 5 4 3 3 4
+digits,53,LinearSVC,6,uniform,6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6
+digits,53,LinearSVC,6,weight_range,1 7 6 6 7 6 7 8 6 7 7 6 7 6 6 8 6 6 6 7 6 7 7 8 1 6 6 6 6 6 7 7 1 6 6 6 6 5 7 1 7 6 6 7 6 6 7 8 6 7 6 6 6 6 6 7 1 7 6 6 6 6 6 6
+digits,53,LinearSVC,6,margin,1 7 6 7 6 6 7 7 6 7 6 6 6 6 7 7 7 6 6 6 6 7 7 8 1 6 6 6 6 6 7 7 1 7 6 6 6 5 7 1 7 6 6 7 6 6 6 8 6 7 6 6 6 6 6 8 1 8 6 6 6 6 6 7
+digits,53,LinearSVC,6,receiver_search,1 7 6 7 6 6 7 7 6 7 6 6 6 6 7 7 7 6 6 6 6 7 7 8 1 6 6 6 6 6 7 7 1 7 6 6 6 5 7 1 7 5 6 7 7 6 6 8 6 7 6 6 6 6 6 8 1 8 6 6 6 6 6 7
+digits,71,LogisticRegression,2,uniform,2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2
+digits,71,LogisticRegression,2,weight_range,1 2 2 2 3 2 2 2 2 3 2 1 2 1 2 2 3 2 2 3 2 3 3 1 3 1 2 2 2 2 3 2 1 2 1 2 2 1 3 1 1 3 2 3 2 2 2 1 1 2 2 2 2 2 2 3 1 3 2 2 2 2 2 2
+digits,71,LogisticRegression,2,margin,1 2 2 2 2 2 3 2 2 3 2 1 2 2 2 2 3 2 2 2 2 3 3 1 2 2 2 2 2 2 3 1 1 2 2 2 2 1 3 1 1 2 3 3 2 2 2 1 1 2 2 2 2 2 2 3 1 3 2 2 2 2 2 2
+digits,71,LogisticRegression,2,receiver_search,1 2 2 3 2 2 3 1 2 3 2 1 2 3 2 2 4 1 2 3 2 2 3 1 1 2 2 2 1 1 3 1 1 2 2 2 1 1 2 1 1 3 3 3 2 2 2 1 1 2 2 2 3 2 2 3 1 3 2 2 2 3 3 2
+digits,71,LogisticRegression,3,uniform,3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3
+digits,71,LogisticRegression,3,weight_range,1 3 3 3 4 3 3 3 4 4 3 2 3 3 3 3 4 3 3 4 3 4 4 3 4 3 3 3 3 3 4 3 1 3 3 3 3 3 4 1 1 4 3 4 3 3 3 2 1 3 3 3 3 3 3 4 1 4 3 3 3 3 3 3
+digits,71,LogisticRegression,3,margin,1 3 3 3 4 4 4 3 4 4 3 2 3 3 3 3 4 3 3 3 4 4 4 2 3 3 3 4 3 3 4 2 1 3 3 3 3 2 4 1 1 3 4 4 3 3 3 2 1 3 3 4 3 3 3 4 1 4 3 3 3 3 3 3
+digits,71,LogisticRegression,3,receiver_search,1 3 3 3 4 3 3 3 4 4 3 2 3 3 3 3 4 3 3 3 4 4 4 2 3 3 3 4 3 3 4 2 1 3 3 2 3 2 4 1 1 4 4 4 3 3 4 2 1 3 3 4 3 3 4 4 1 4 3 3 3 3 3 3
+digits,71,LogisticRegression,4,uniform,4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4
+digits,71,LogisticRegression,4,weight_range,1 4 4 4 5 4 5 4 5 5 4 4 4 4 4 4 5 4 4 5 5 5 5 4 5 4 4 5 4 4 5 4 1 4 4 4 4 4 5 1 2 5 4 5 4 4 4 4 1 4 4 4 4 4 4 5 1 5 4 4 4 4 4 4
+digits,71,LogisticRegression,4,margin,1 5 4 4 5 5 5 4 5 5 4 3 4 4 4 4 5 4 4 4 5 5 5 3 4 4 5 5 4 4 5 3 1 4 4 4 4 4 5 1 2 5 5 5 4 4 4 4 1 4 4 5 4 4 4 5 1 5 4 4 4 4 4 4
+digits,71,LogisticRegression,4,receiver_search,1 5 4 4 5 5 6 4 5 5 5 3 4 4 4 4 5 4 4 4 5 5 5 3 4 4 5 5 4 4 5 3 1 4 4 3 4 3 5 1 2 5 5 5 4 4 4 4 1 5 4 5 4 4 4 5 1 5 4 3 4 4 4 4
+digits,71,LogisticRegression,6,uniform,6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6
+digits,71,LogisticRegression,6,weight_range,1 6 6 7 7 7 7 6 7 7 6 6 6 6 6 7 8 6 6 7 7 7 7 6 7 6 6 7 7 6 7 6 1 6 6 6 6 6 7 1 4 7 7 7 6 6 6 6 3 6 6 7 6 6 6 7 1 7 6 6 6 6 7 6
+digits,71,LogisticRegression,6,margin,1 7 6 6 7 7 7 6 7 7 6 6 7 6 7 6 7 6 6 7 7 7 7 5 6 6 7 7 6 6 7 6 1 7 6 6 7 6 7 1 4 7 7 7 6 6 6 6 3 7 6 7 6 6 6 7 1 7 6 6 6 6 6 6
+digits,71,LogisticRegression,6,receiver_search,1 6 6 6 7 7 7 6 7 7 7 5 6 6 7 6 8 6 6 7 7 7 7 6 7 6 6 7 7 6 7 5 1 6 6 5 7 6 7 1 5 7 7 7 7 5 6 6 3 7 6 6 6 6 6 7 1 7 6 6 6 6 7 7
+digits,71,LinearSVC,2,uniform,2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2
+digits,71,LinearSVC,2,weight_range,1 2 2 2 2 2 2 3 2 3 2 1 2 1 2 3 3 2 2 2 2 2 3 3 3 1 2 2 1 2 3 2 1 2 1 2 2 1 3 1 3 2 2 3 1 1 2 3 3 2 2 2 2 1 2 3 1 2 1 1 2 2 2 3
+digits,71,LinearSVC,2,margin,1 2 2 2 2 2 2 3 2 2 2 1 2 2 2 2 3 2 2 2 2 2 2 3 3 1 2 2 1 2 2 2 1 2 1 2 2 1 3 1 3 2 2 3 1 2 2 3 3 2 2 2 2 2 2 3 1 2 2 1 2 2 2 3
+digits,71,LinearSVC,2,receiver_search,1 2 3 3 2 3 2 3 1 3 2 1 2 3 2 2 3 2 2 2 2 2 3 3 1 1 2 1 2 1 4 1 1 2 1 2 2 1 3 1 1 2 2 3 1 2 2 3 2 1 2 2 1 3 2 3 1 2 2 3 2 2 1 3
+digits,71,LinearSVC,3,uniform,3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3
+digits,71,LinearSVC,3,weight_range,1 4 3 3 3 3 3 4 3 4 3 2 3 2 3 4 4 3 3 3 3 4 4 4 4 2 3 3 2 3 4 3 1 3 2 3 3 2 4 1 4 3 3 4 2 3 3 4 4 3 3 3 3 2 3 4 1 3 3 2 3 3 3 4
+digits,71,LinearSVC,3,margin,1 4 3 3 3 3 3 4 3 3 3 2 3 3 3 3 4 3 3 3 3 4 3 4 4 2 3 3 2 3 4 3 1 3 2 3 3 2 4 1 4 3 3 4 3 3 3 4 4 3 3 3 3 3 3 4 1 3 3 2 3 3 3 4
+digits,71,LinearSVC,3,receiver_search,1 4 3 3 3 3 2 4 3 4 2 2 3 4 3 4 4 3 3 3 3 4 4 4 3 3 3 3 2 3 4 3 1 2 2 2 3 3 4 1 3 3 3 4 3 3 3 4 4 3 3 3 3 3 3 4 1 3 3 2 3 4 3 3
+digits,71,LinearSVC,4,uniform,4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4
+digits,71,LinearSVC,4,weight_range,1 5 4 4 4 4 4 5 4 5 4 3 4 4 4 5 5 4 4 4 4 5 5 5 5 4 4 4 3 4 5 4 1 4 3 4 4 3 5 1 5 4 4 5 3 4 4 5 5 4 4 4 4 4 4 5 1 5 4 3 4 4 4 5
+digits,71,LinearSVC,4,margin,1 5 4 4 4 4 4 5 4 5 4 3 4 4 4 5 5 4 4 4 4 5 5 5 5 3 4 4 3 4 5 4 1 4 3 4 4 3 5 1 5 4 4 5 4 4 4 5 5 4 4 4 4 4 4 5 1 5 4 3 4 4 4 5
+digits,71,LinearSVC,4,receiver_search,1 5 4 4 4 4 4 5 4 5 4 3 4 4 4 5 5 4 3 5 4 5 5 5 5 4 4 4 3 5 5 4 1 4 3 4 4 3 5 1 5 4 4 5 3 4 4 5 5 4 5 4 4 4 4 5 1 5 3 3 3 4 4 5
+digits,71,LinearSVC,6,uniform,6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6
+digits,71,LinearSVC,6,weight_range,1 7 6 6 7 6 6 7 6 7 7 6 6 6 6 7 7 6 6 7 6 7 7 7 8 6 6 6 5 6 7 6 1 6 5 6 6 5 7 1 7 6 6 7 6 6 6 7 7 6 6 6 6 6 6 7 1 7 6 6 6 6 7 7
+digits,71,LinearSVC,6,margin,1 7 6 6 6 7 6 7 6 7 6 5 6 6 6 7 7 6 6 6 6 7 7 7 7 6 6 6 5 6 7 7 1 6 6 6 6 5 7 1 7 6 7 7 6 6 6 7 7 7 6 6 6 6 6 8 1 7 6 6 6 6 6 7
+digits,71,LinearSVC,6,receiver_search,1 7 6 6 6 6 6 7 6 7 7 5 6 6 6 7 7 6 6 7 6 7 7 7 8 6 6 7 5 6 7 6 1 6 5 6 6 5 7 1 7 6 6 7 6 6 7 7 7 6 6 6 6 6 6 7 1 7 6 6 6 6 7 7
+wine,11,LogisticRegression,2,uniform,2 2 2 2 2 2 2 2 2 2 2 2 2
+wine,11,LogisticRegression,2,weight_range,2 2 2 2 1 1 2 1 2 3 3 2 3
+wine,11,LogisticRegression,2,margin,2 2 3 2 1 1 2 1 2 3 2 2 3
+wine,11,LogisticRegression,2,receiver_search,3 2 1 3 1 1 2 1 2 3 2 2 3
+wine,11,LogisticRegression,3,uniform,3 3 3 3 3 3 3 3 3 3 3 3 3
+wine,11,LogisticRegression,3,weight_range,3 3 4 3 1 2 3 2 3 4 4 3 4
+wine,11,LogisticRegression,3,margin,4 3 4 3 2 1 3 2 3 4 3 3 4
+wine,11,LogisticRegression,3,receiver_search,3 3 4 3 2 2 3 2 2 5 3 3 4
+wine,11,LogisticRegression,4,uniform,4 4 4 4 4 4 4 4 4 4 4 4 4
+wine,11,LogisticRegression,4,weight_range,4 4 5 4 2 3 4 3 4 5 5 4 5
+wine,11,LogisticRegression,4,margin,5 4 5 4 3 2 4 3 4 5 4 4 5
+wine,11,LogisticRegression,4,receiver_search,4 5 4 4 3 2 4 4 5 6 4 3 4
+wine,11,LogisticRegression,6,uniform,6 6 6 6 6 6 6 6 6 6 6 6 6
+wine,11,LogisticRegression,6,weight_range,6 6 7 6 4 5 6 5 6 7 7 6 7
+wine,11,LogisticRegression,6,margin,7 6 7 6 5 4 6 5 6 7 6 6 7
+wine,11,LogisticRegression,6,receiver_search,7 5 8 6 4 6 6 6 6 8 5 4 7
+wine,11,LinearSVC,2,uniform,2 2 2 2 2 2 2 2 2 2 2 2 2
+wine,11,LinearSVC,2,weight_range,2 2 2 2 1 1 3 1 2 3 2 2 3
+wine,11,LinearSVC,2,margin,2 2 3 3 1 1 2 1 2 3 1 2 3
+wine,11,LinearSVC,2,receiver_search,2 2 2 3 1 1 2 1 3 3 1 2 3
+wine,11,LinearSVC,3,uniform,3 3 3 3 3 3 3 3 3 3 3 3 3
+wine,11,LinearSVC,3,weight_range,3 3 3 3 2 1 4 2 3 5 3 3 4
+wine,11,LinearSVC,3,margin,3 3 4 4 2 1 3 2 3 5 2 3 4
+wine,11,LinearSVC,3,receiver_search,3 3 4 3 2 1 3 1 3 5 3 3 5
+wine,11,LinearSVC,4,uniform,4 4 4 4 4 4 4 4 4 4 4 4 4
+wine,11,LinearSVC,4,weight_range,4 4 5 4 3 1 5 3 4 6 4 4 5
+wine,11,LinearSVC,4,margin,4 4 5 5 3 1 4 3 4 6 3 4 6
+wine,11,LinearSVC,4,receiver_search,4 4 4 4 2 2 5 4 5 6 4 3 5
+wine,11,LinearSVC,6,uniform,6 6 6 6 6 6 6 6 6 6 6 6 6
+wine,11,LinearSVC,6,weight_range,6 6 7 6 5 3 7 5 6 8 6 6 7
+wine,11,LinearSVC,6,margin,6 6 7 7 5 3 6 5 6 8 5 6 8
+wine,11,LinearSVC,6,receiver_search,7 6 7 6 5 3 6 5 7 8 6 5 7
+wine,23,LogisticRegression,2,uniform,2 2 2 2 2 2 2 2 2 2 2 2 2
+wine,23,LogisticRegression,2,weight_range,3 2 2 3 1 1 2 1 1 3 2 2 3
+wine,23,LogisticRegression,2,margin,3 2 2 2 1 1 2 1 1 3 3 2 3
+wine,23,LogisticRegression,2,receiver_search,3 3 2 3 1 1 2 1 1 2 2 2 3
+wine,23,LogisticRegression,3,uniform,3 3 3 3 3 3 3 3 3 3 3 3 3
+wine,23,LogisticRegression,3,weight_range,4 3 3 4 1 2 3 2 2 4 4 3 4
+wine,23,LogisticRegression,3,margin,4 3 4 4 1 2 3 2 1 4 4 3 4
+wine,23,LogisticRegression,3,receiver_search,4 4 4 3 1 2 3 2 1 4 4 3 4
+wine,23,LogisticRegression,4,uniform,4 4 4 4 4 4 4 4 4 4 4 4 4
+wine,23,LogisticRegression,4,weight_range,5 4 4 5 2 3 4 3 3 5 5 4 5
+wine,23,LogisticRegression,4,margin,5 4 5 5 2 3 4 3 2 5 5 4 5
+wine,23,LogisticRegression,4,receiver_search,5 4 5 4 1 3 5 3 3 4 5 4 6
+wine,23,LogisticRegression,6,uniform,6 6 6 6 6 6 6 6 6 6 6 6 6
+wine,23,LogisticRegression,6,weight_range,7 6 6 7 4 5 6 5 5 7 7 6 7
+wine,23,LogisticRegression,6,margin,7 6 7 7 4 5 6 5 4 7 7 6 7
+wine,23,LogisticRegression,6,receiver_search,6 6 7 7 2 6 6 4 5 7 7 7 8
+wine,23,LinearSVC,2,uniform,2 2 2 2 2 2 2 2 2 2 2 2 2
+wine,23,LinearSVC,2,weight_range,3 1 2 3 1 1 3 1 1 3 2 2 3
+wine,23,LinearSVC,2,margin,3 1 2 3 1 1 3 1 2 3 2 1 3
+wine,23,LinearSVC,2,receiver_search,3 1 2 3 1 1 2 1 1 3 2 2 4
+wine,23,LinearSVC,3,uniform,3 3 3 3 3 3 3 3 3 3 3 3 3
+wine,23,LinearSVC,3,weight_range,4 2 4 4 2 1 4 1 3 4 3 3 4
+wine,23,LinearSVC,3,margin,4 3 4 4 1 1 4 1 3 4 3 3 4
+wine,23,LinearSVC,3,receiver_search,2 3 4 4 1 1 5 2 3 4 4 2 4
+wine,23,LinearSVC,4,uniform,4 4 4 4 4 4 4 4 4 4 4 4 4
+wine,23,LinearSVC,4,weight_range,5 3 5 5 3 2 5 2 4 5 4 4 5
+wine,23,LinearSVC,4,margin,5 4 5 5 3 1 5 2 4 5 4 4 5
+wine,23,LinearSVC,4,receiver_search,5 4 5 4 3 2 5 3 3 5 5 2 6
+wine,23,LinearSVC,6,uniform,6 6 6 6 6 6 6 6 6 6 6 6 6
+wine,23,LinearSVC,6,weight_range,7 5 7 7 5 4 7 4 6 7 6 6 7
+wine,23,LinearSVC,6,margin,7 6 7 7 5 3 7 4 6 7 6 6 7
+wine,23,LinearSVC,6,receiver_search,7 6 7 7 4 3 6 5 5 8 7 5 8
+wine,37,LogisticRegression,2,uniform,2 2 2 2 2 2 2 2 2 2 2 2 2
+wine,37,LogisticRegression,2,weight_range,2 2 3 2 1 2 2 1 1 3 2 2 3
+wine,37,LogisticRegression,2,margin,2 2 3 2 1 1 2 1 1 3 3 2 3
+wine,37,LogisticRegression,2,receiver_search,2 2 3 2 1 1 2 1 1 3 2 2 4
+wine,37,LogisticRegression,3,uniform,3 3 3 3 3 3 3 3 3 3 3 3 3
+wine,37,LogisticRegression,3,weight_range,3 3 4 3 2 3 3 2 2 4 3 3 4
+wine,37,LogisticRegression,3,margin,3 3 4 3 2 2 4 1 2 4 4 3 4
+wine,37,LogisticRegression,3,receiver_search,3 3 4 2 2 3 4 1 3 4 3 3 4
+wine,37,LogisticRegression,4,uniform,4 4 4 4 4 4 4 4 4 4 4 4 4
+wine,37,LogisticRegression,4,weight_range,4 4 5 4 3 4 4 3 3 5 4 4 5
+wine,37,LogisticRegression,4,margin,4 4 5 4 3 3 5 2 3 5 5 4 5
+wine,37,LogisticRegression,4,receiver_search,5 5 4 2 3 4 5 1 4 5 5 4 5
+wine,37,LogisticRegression,6,uniform,6 6 6 6 6 6 6 6 6 6 6 6 6
+wine,37,LogisticRegression,6,weight_range,6 6 7 6 5 6 6 5 5 7 6 6 7
+wine,37,LogisticRegression,6,margin,6 6 7 6 5 5 7 4 5 7 7 6 7
+wine,37,LogisticRegression,6,receiver_search,5 5 8 6 6 5 7 3 5 7 7 6 8
+wine,37,LinearSVC,2,uniform,2 2 2 2 2 2 2 2 2 2 2 2 2
+wine,37,LinearSVC,2,weight_range,2 2 3 2 2 1 2 1 1 3 2 2 3
+wine,37,LinearSVC,2,margin,2 2 3 2 2 1 2 1 1 3 2 2 3
+wine,37,LinearSVC,2,receiver_search,3 2 3 2 1 1 3 1 1 3 1 2 3
+wine,37,LinearSVC,3,uniform,3 3 3 3 3 3 3 3 3 3 3 3 3
+wine,37,LinearSVC,3,weight_range,4 3 4 4 3 1 3 1 1 4 3 3 5
+wine,37,LinearSVC,3,margin,3 3 4 4 3 1 3 1 1 5 3 3 5
+wine,37,LinearSVC,3,receiver_search,3 3 4 3 4 1 4 1 1 5 3 2 5
+wine,37,LinearSVC,4,uniform,4 4 4 4 4 4 4 4 4 4 4 4 4
+wine,37,LinearSVC,4,weight_range,5 4 5 5 4 2 4 2 2 5 4 4 6
+wine,37,LinearSVC,4,margin,4 4 5 5 4 2 4 2 2 6 4 4 6
+wine,37,LinearSVC,4,receiver_search,5 5 5 2 5 2 5 2 2 5 5 4 5
+wine,37,LinearSVC,6,uniform,6 6 6 6 6 6 6 6 6 6 6 6 6
+wine,37,LinearSVC,6,weight_range,7 6 7 7 6 4 6 4 4 7 6 6 8
+wine,37,LinearSVC,6,margin,6 6 7 7 6 4 6 4 4 8 6 6 8
+wine,37,LinearSVC,6,receiver_search,7 5 8 6 5 3 7 5 3 8 7 6 8
+wine,53,LogisticRegression,2,uniform,2 2 2 2 2 2 2 2 2 2 2 2 2
+wine,53,LogisticRegression,2,weight_range,3 1 2 2 1 2 2 1 2 3 2 2 3
+wine,53,LogisticRegression,2,margin,3 1 2 2 2 1 2 1 2 3 2 2 3
+wine,53,LogisticRegression,2,receiver_search,2 1 2 2 2 1 3 1 2 3 2 3 2
+wine,53,LogisticRegression,3,uniform,3 3 3 3 3 3 3 3 3 3 3 3 3
+wine,53,LogisticRegression,3,weight_range,4 2 3 3 3 3 3 1 3 4 3 3 4
+wine,53,LogisticRegression,3,margin,4 2 3 3 3 2 3 2 3 4 3 3 4
+wine,53,LogisticRegression,3,receiver_search,5 2 4 3 2 3 2 2 3 4 3 3 3
+wine,53,LogisticRegression,4,uniform,4 4 4 4 4 4 4 4 4 4 4 4 4
+wine,53,LogisticRegression,4,weight_range,5 3 4 4 4 4 4 2 4 5 4 4 5
+wine,53,LogisticRegression,4,margin,5 3 4 4 4 3 4 3 4 5 4 4 5
+wine,53,LogisticRegression,4,receiver_search,5 4 4 3 3 4 4 3 4 5 5 4 4
+wine,53,LogisticRegression,6,uniform,6 6 6 6 6 6 6 6 6 6 6 6 6
+wine,53,LogisticRegression,6,weight_range,7 5 6 6 6 6 6 4 6 7 6 6 7
+wine,53,LogisticRegression,6,margin,7 5 6 6 6 5 6 5 6 7 6 6 7
+wine,53,LogisticRegression,6,receiver_search,6 6 7 7 6 7 3 4 5 7 7 5 8
+wine,53,LinearSVC,2,uniform,2 2 2 2 2 2 2 2 2 2 2 2 2
+wine,53,LinearSVC,2,weight_range,3 1 2 3 1 1 2 1 2 3 2 2 3
+wine,53,LinearSVC,2,margin,3 1 2 3 1 1 2 1 2 3 2 2 3
+wine,53,LinearSVC,2,receiver_search,2 2 2 3 2 1 2 1 2 3 2 2 2
+wine,53,LinearSVC,3,uniform,3 3 3 3 3 3 3 3 3 3 3 3 3
+wine,53,LinearSVC,3,weight_range,4 2 3 4 2 2 4 1 3 4 3 3 4
+wine,53,LinearSVC,3,margin,4 2 4 4 2 2 3 1 3 4 3 3 4
+wine,53,LinearSVC,3,receiver_search,3 2 4 3 2 2 4 1 3 5 4 2 4
+wine,53,LinearSVC,4,uniform,4 4 4 4 4 4 4 4 4 4 4 4 4
+wine,53,LinearSVC,4,weight_range,5 3 4 5 3 3 5 2 4 5 4 4 5
+wine,53,LinearSVC,4,margin,5 3 5 5 3 3 4 2 4 5 4 4 5
+wine,53,LinearSVC,4,receiver_search,5 4 4 5 3 4 3 2 4 5 5 2 6
+wine,53,LinearSVC,6,uniform,6 6 6 6 6 6 6 6 6 6 6 6 6
+wine,53,LinearSVC,6,weight_range,7 5 6 7 5 5 7 4 6 7 6 6 7
+wine,53,LinearSVC,6,margin,7 5 7 7 5 5 6 4 6 7 6 6 7
+wine,53,LinearSVC,6,receiver_search,7 6 7 7 5 5 6 4 5 7 7 6 6
+wine,71,LogisticRegression,2,uniform,2 2 2 2 2 2 2 2 2 2 2 2 2
+wine,71,LogisticRegression,2,weight_range,3 2 3 2 1 1 2 1 1 2 3 2 3
+wine,71,LogisticRegression,2,margin,3 2 3 2 1 1 2 1 1 2 3 2 3
+wine,71,LogisticRegression,2,receiver_search,3 2 3 2 1 1 2 1 1 2 3 2 3
+wine,71,LogisticRegression,3,uniform,3 3 3 3 3 3 3 3 3 3 3 3 3
+wine,71,LogisticRegression,3,weight_range,4 3 4 3 2 2 3 2 2 3 4 3 4
+wine,71,LogisticRegression,3,margin,4 3 4 3 2 2 3 2 2 3 4 3 4
+wine,71,LogisticRegression,3,receiver_search,3 3 3 3 3 2 3 2 2 3 4 4 4
+wine,71,LogisticRegression,4,uniform,4 4 4 4 4 4 4 4 4 4 4 4 4
+wine,71,LogisticRegression,4,weight_range,5 4 5 4 3 3 4 3 3 4 5 4 5
+wine,71,LogisticRegression,4,margin,5 4 5 4 3 3 4 3 3 4 5 4 5
+wine,71,LogisticRegression,4,receiver_search,5 4 5 4 4 4 3 2 2 5 4 5 5
+wine,71,LogisticRegression,6,uniform,6 6 6 6 6 6 6 6 6 6 6 6 6
+wine,71,LogisticRegression,6,weight_range,7 6 7 6 5 5 6 5 5 6 7 6 7
+wine,71,LogisticRegression,6,margin,7 6 7 6 5 5 6 5 5 6 7 6 7
+wine,71,LogisticRegression,6,receiver_search,7 6 8 5 5 5 6 6 4 6 6 6 8
+wine,71,LinearSVC,2,uniform,2 2 2 2 2 2 2 2 2 2 2 2 2
+wine,71,LinearSVC,2,weight_range,3 1 3 2 1 1 2 1 1 3 3 2 3
+wine,71,LinearSVC,2,margin,3 1 3 2 1 1 2 1 1 3 3 2 3
+wine,71,LinearSVC,2,receiver_search,3 1 3 2 1 1 2 1 1 3 3 2 3
+wine,71,LinearSVC,3,uniform,3 3 3 3 3 3 3 3 3 3 3 3 3
+wine,71,LinearSVC,3,weight_range,4 2 4 3 2 1 4 3 1 4 4 3 4
+wine,71,LinearSVC,3,margin,4 2 4 3 3 1 3 3 1 4 4 3 4
+wine,71,LinearSVC,3,receiver_search,4 3 5 4 2 1 3 2 1 5 3 2 4
+wine,71,LinearSVC,4,uniform,4 4 4 4 4 4 4 4 4 4 4 4 4
+wine,71,LinearSVC,4,weight_range,5 3 5 4 4 2 5 4 1 5 5 4 5
+wine,71,LinearSVC,4,margin,5 3 5 4 4 2 5 4 1 5 5 4 5
+wine,71,LinearSVC,4,receiver_search,5 3 6 4 4 2 4 3 1 6 4 4 6
+wine,71,LinearSVC,6,uniform,6 6 6 6 6 6 6 6 6 6 6 6 6
+wine,71,LinearSVC,6,weight_range,7 5 7 6 6 4 7 6 3 7 7 6 7
+wine,71,LinearSVC,6,margin,7 5 7 6 6 4 7 6 3 7 7 6 7
+wine,71,LinearSVC,6,receiver_search,7 6 8 5 5 4 6 6 2 8 7 6 8
+breast_cancer,11,LogisticRegression,2,uniform,2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2
+breast_cancer,11,LogisticRegression,2,weight_range,2 2 1 2 2 1 2 2 1 2 3 2 2 3 2 2 1 1 2 3 3 3 3 3 2 1 2 2 2 1
+breast_cancer,11,LogisticRegression,2,margin,2 2 1 2 2 1 2 2 1 2 3 2 2 3 2 2 1 1 2 3 3 3 3 3 2 1 2 2 2 1
+breast_cancer,11,LogisticRegression,2,receiver_search,2 2 1 2 1 1 2 2 1 2 3 3 3 3 1 2 1 1 2 3 3 3 3 4 1 1 2 2 1 2
+breast_cancer,11,LogisticRegression,3,uniform,3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3
+breast_cancer,11,LogisticRegression,3,weight_range,3 3 3 3 3 1 3 3 1 3 4 3 4 4 3 3 1 1 3 4 4 4 4 4 3 2 3 4 3 3
+breast_cancer,11,LogisticRegression,3,margin,3 3 3 3 3 1 3 3 1 3 4 3 4 4 3 3 1 1 3 4 4 4 4 4 3 2 3 4 3 3
+breast_cancer,11,LogisticRegression,3,receiver_search,3 4 3 3 3 1 3 3 1 3 5 3 4 5 2 2 1 2 3 4 3 4 3 4 3 2 3 4 3 3
+breast_cancer,11,LogisticRegression,4,uniform,4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4
+breast_cancer,11,LogisticRegression,4,weight_range,4 4 4 4 4 1 4 4 2 4 5 5 5 5 4 4 2 2 4 5 5 5 5 5 4 3 4 5 4 4
+breast_cancer,11,LogisticRegression,4,margin,4 4 4 4 4 1 4 4 2 4 5 5 5 5 4 4 2 2 4 5 5 5 5 5 4 3 4 5 4 4
+breast_cancer,11,LogisticRegression,4,receiver_search,4 5 4 4 4 1 4 4 2 4 5 5 4 5 3 4 3 2 4 5 5 5 5 5 5 3 3 5 4 4
+breast_cancer,11,LogisticRegression,6,uniform,6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6
+breast_cancer,11,LogisticRegression,6,weight_range,6 7 6 6 6 1 6 6 4 6 7 7 7 7 6 6 5 4 6 7 7 7 7 7 6 5 6 7 6 6
+breast_cancer,11,LogisticRegression,6,margin,6 7 6 6 6 1 6 6 4 6 7 7 7 7 6 6 5 4 6 7 7 7 7 7 6 5 6 7 6 6
+breast_cancer,11,LogisticRegression,6,receiver_search,5 7 6 6 5 1 7 7 4 6 7 6 7 7 6 6 5 4 7 7 7 7 8 7 6 5 6 7 6 5
+breast_cancer,11,LinearSVC,2,uniform,2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2
+breast_cancer,11,LinearSVC,2,weight_range,1 1 1 2 1 2 3 2 1 2 3 3 1 4 3 1 1 1 1 4 3 3 3 3 1 1 2 2 1 3
+breast_cancer,11,LinearSVC,2,margin,1 1 1 2 1 2 3 2 1 2 3 3 1 4 3 1 1 1 1 4 3 3 3 3 1 1 2 2 1 3
+breast_cancer,11,LinearSVC,2,receiver_search,1 1 1 1 1 2 3 2 1 2 3 3 1 5 2 1 1 1 1 4 4 3 3 3 1 1 2 2 1 3
+breast_cancer,11,LinearSVC,3,uniform,3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3
+breast_cancer,11,LinearSVC,3,weight_range,3 1 2 3 1 3 4 3 1 4 5 4 1 5 4 2 1 1 3 5 5 4 4 5 2 1 3 4 2 4
+breast_cancer,11,LinearSVC,3,margin,3 1 2 3 1 3 4 3 1 4 5 4 1 5 4 2 1 1 3 5 5 4 4 5 2 1 3 4 2 4
+breast_cancer,11,LinearSVC,3,receiver_search,3 1 2 3 1 3 5 3 1 3 5 4 1 5 4 2 1 1 3 5 5 5 4 5 2 1 3 4 1 4
+breast_cancer,11,LinearSVC,4,uniform,4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4
+breast_cancer,11,LinearSVC,4,weight_range,4 2 4 4 2 4 5 4 2 5 6 5 1 6 5 3 2 2 4 6 6 5 5 6 3 2 4 5 3 5
+breast_cancer,11,LinearSVC,4,margin,4 2 4 4 2 4 5 4 2 5 6 5 1 6 5 3 2 2 4 6 6 5 5 6 3 2 4 5 3 5
+breast_cancer,11,LinearSVC,4,receiver_search,4 1 4 4 2 4 6 4 2 5 6 5 1 6 5 3 2 2 4 6 6 6 4 6 3 1 5 5 3 5
+breast_cancer,11,LinearSVC,6,uniform,6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6
+breast_cancer,11,LinearSVC,6,weight_range,6 4 6 6 4 6 7 6 4 7 8 7 3 8 7 5 4 4 6 8 8 7 7 8 5 4 6 7 5 7
+breast_cancer,11,LinearSVC,6,margin,6 4 6 6 4 6 7 6 4 7 8 7 3 8 7 5 4 4 6 8 8 7 7 8 5 4 6 7 5 7
+breast_cancer,11,LinearSVC,6,receiver_search,6 4 6 6 4 6 7 6 4 7 7 7 3 8 8 5 4 4 6 8 7 7 8 8 5 4 6 7 5 7
+breast_cancer,23,LogisticRegression,2,uniform,2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2
+breast_cancer,23,LogisticRegression,2,weight_range,2 1 2 2 1 2 2 3 1 1 3 1 3 3 1 2 1 1 1 3 3 3 2 3 3 1 2 2 3 2
+breast_cancer,23,LogisticRegression,2,margin,2 1 2 2 1 2 2 3 1 1 3 1 3 3 1 2 1 1 1 3 3 3 2 3 3 1 2 2 3 2
+breast_cancer,23,LogisticRegression,2,receiver_search,1 1 1 3 2 1 2 2 1 1 3 1 3 3 1 2 1 1 2 3 3 3 3 4 3 1 3 1 3 1
+breast_cancer,23,LogisticRegression,3,uniform,3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3
+breast_cancer,23,LogisticRegression,3,weight_range,3 3 3 3 2 3 3 4 2 1 4 1 4 5 2 4 1 2 2 4 4 4 4 4 4 1 3 3 4 3
+breast_cancer,23,LogisticRegression,3,margin,3 3 3 3 2 3 3 4 2 1 4 1 4 5 2 4 1 2 2 4 4 4 4 4 4 1 3 3 4 3
+breast_cancer,23,LogisticRegression,3,receiver_search,3 3 3 3 2 3 3 4 2 1 4 1 4 5 2 4 1 2 2 5 4 4 4 3 4 1 3 3 4 3
+breast_cancer,23,LogisticRegression,4,uniform,4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4
+breast_cancer,23,LogisticRegression,4,weight_range,4 4 4 4 3 4 4 5 3 2 5 1 5 6 3 5 2 3 3 5 5 5 5 5 5 2 4 4 5 5
+breast_cancer,23,LogisticRegression,4,margin,4 4 4 4 3 4 4 5 3 2 5 1 5 6 3 5 2 3 3 5 5 5 5 5 5 2 4 4 5 5
+breast_cancer,23,LogisticRegression,4,receiver_search,4 4 4 4 3 4 4 5 3 2 5 1 5 6 3 5 1 3 3 5 5 5 5 4 5 3 5 5 5 4
+breast_cancer,23,LogisticRegression,6,uniform,6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6
+breast_cancer,23,LogisticRegression,6,weight_range,6 6 6 6 5 6 6 7 5 4 8 1 7 8 5 7 4 5 5 7 7 7 7 7 7 4 7 6 7 7
+breast_cancer,23,LogisticRegression,6,margin,6 6 6 6 5 6 6 7 5 4 8 1 7 8 5 7 4 5 5 7 7 7 7 7 7 4 7 6 7 7
+breast_cancer,23,LogisticRegression,6,receiver_search,6 5 6 6 5 6 7 7 5 3 8 1 8 8 5 7 4 5 5 7 7 7 6 7 7 4 7 6 8 7
+breast_cancer,23,LinearSVC,2,uniform,2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2
+breast_cancer,23,LinearSVC,2,weight_range,1 1 1 1 2 3 1 3 2 1 3 1 2 4 2 1 2 1 2 3 2 2 3 3 1 2 3 1 3 3
+breast_cancer,23,LinearSVC,2,margin,1 1 1 1 2 3 1 3 2 1 3 1 2 4 2 1 2 1 2 3 2 2 3 3 1 2 3 1 3 3
+breast_cancer,23,LinearSVC,2,receiver_search,1 1 1 1 2 3 2 3 1 1 3 1 1 3 1 1 3 2 2 4 1 3 2 4 1 3 2 1 3 3
+breast_cancer,23,LinearSVC,3,uniform,3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3
+breast_cancer,23,LinearSVC,3,weight_range,1 1 2 1 3 4 2 5 3 1 4 1 3 5 3 1 4 2 3 5 4 4 4 4 1 4 4 3 4 4
+breast_cancer,23,LinearSVC,3,margin,1 1 2 1 3 4 2 5 3 1 4 1 3 5 3 1 4 2 3 5 4 4 4 4 1 4 4 3 4 4
+breast_cancer,23,LinearSVC,3,receiver_search,2 1 1 1 3 5 2 5 2 1 4 1 3 6 3 1 4 2 3 5 4 3 4 4 1 4 4 3 4 4
+breast_cancer,23,LinearSVC,4,uniform,4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4
+breast_cancer,23,LinearSVC,4,weight_range,3 2 3 1 4 5 3 6 4 2 5 1 4 6 4 2 5 3 4 6 5 5 5 6 1 5 5 4 5 6
+breast_cancer,23,LinearSVC,4,margin,3 2 3 1 4 5 3 6 4 2 5 1 4 6 4 2 5 3 4 6 5 5 5 6 1 5 5 4 5 6
+breast_cancer,23,LinearSVC,4,receiver_search,3 2 2 2 4 5 3 6 5 2 4 1 4 6 4 3 5 3 4 6 5 5 5 6 1 4 5 4 5 6
+breast_cancer,23,LinearSVC,6,uniform,6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6
+breast_cancer,23,LinearSVC,6,weight_range,5 5 5 3 6 7 5 8 6 4 8 1 6 8 6 4 7 5 6 8 7 7 7 8 3 7 7 6 7 8
+breast_cancer,23,LinearSVC,6,margin,5 5 5 3 6 7 5 8 6 4 8 1 6 8 6 4 7 5 6 8 7 7 7 8 3 7 7 6 7 8
+breast_cancer,23,LinearSVC,6,receiver_search,5 4 5 2 6 7 5 8 6 4 8 1 6 8 6 3 7 6 6 8 7 7 7 8 4 7 7 6 8 8
+breast_cancer,37,LogisticRegression,2,uniform,2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2
+breast_cancer,37,LogisticRegression,2,weight_range,2 2 2 2 2 1 2 2 1 2 3 2 2 3 1 2 1 1 1 3 3 3 2 3 3 1 2 2 3 1
+breast_cancer,37,LogisticRegression,2,margin,2 2 2 2 2 1 2 2 1 2 3 2 2 3 1 2 1 1 1 3 3 3 2 3 3 1 2 2 3 1
+breast_cancer,37,LogisticRegression,2,receiver_search,2 2 2 3 2 1 2 3 1 2 3 2 2 3 1 1 2 2 1 1 2 3 2 3 2 1 2 2 4 1
+breast_cancer,37,LogisticRegression,3,uniform,3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3
+breast_cancer,37,LogisticRegression,3,weight_range,3 3 3 3 3 2 4 3 1 3 4 3 3 4 2 4 2 2 2 4 4 5 3 4 4 1 3 3 4 1
+breast_cancer,37,LogisticRegression,3,margin,3 3 3 3 3 2 4 3 1 3 4 3 3 4 2 4 2 2 2 4 4 5 3 4 4 1 3 3 4 1
+breast_cancer,37,LogisticRegression,3,receiver_search,3 3 3 3 3 2 3 3 1 3 4 3 3 4 2 4 2 2 3 4 4 4 3 4 4 1 3 4 4 1
+breast_cancer,37,LogisticRegression,4,uniform,4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4
+breast_cancer,37,LogisticRegression,4,weight_range,4 4 4 4 4 3 5 4 2 4 5 4 4 5 3 5 3 3 3 5 5 6 4 5 5 2 4 4 5 2
+breast_cancer,37,LogisticRegression,4,margin,4 4 4 4 4 3 5 4 2 4 5 4 4 5 3 5 3 3 3 5 5 6 4 5 5 2 4 4 5 2
+breast_cancer,37,LogisticRegression,4,receiver_search,4 4 4 5 4 3 5 5 2 4 6 4 4 5 2 5 3 3 3 5 5 5 4 5 5 3 4 3 5 1
+breast_cancer,37,LogisticRegression,6,uniform,6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6
+breast_cancer,37,LogisticRegression,6,weight_range,6 6 6 6 6 5 7 6 4 6 7 6 6 7 5 7 5 5 5 7 7 8 6 7 7 4 6 6 7 4
+breast_cancer,37,LogisticRegression,6,margin,6 6 6 6 6 5 7 6 4 6 7 6 6 7 5 7 5 5 5 7 7 8 6 7 7 4 6 6 7 4
+breast_cancer,37,LogisticRegression,6,receiver_search,6 6 6 6 6 5 6 7 4 7 7 6 7 7 5 7 5 5 5 7 6 8 6 7 7 4 5 6 7 4
+breast_cancer,37,LinearSVC,2,uniform,2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2
+breast_cancer,37,LinearSVC,2,weight_range,2 1 1 2 2 3 3 2 2 1 3 3 1 3 1 1 1 1 2 3 2 4 1 3 3 1 1 2 4 1
+breast_cancer,37,LinearSVC,2,margin,2 1 1 2 2 3 3 2 2 1 3 3 1 3 1 1 1 1 2 3 2 4 1 3 3 1 1 2 4 1
+breast_cancer,37,LinearSVC,2,receiver_search,1 1 1 2 2 2 3 3 2 1 3 3 1 3 2 1 1 1 2 3 2 4 1 3 2 1 2 2 4 1
+breast_cancer,37,LinearSVC,3,uniform,3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3
+breast_cancer,37,LinearSVC,3,weight_range,3 1 2 3 3 4 4 3 3 2 4 4 1 4 2 2 2 2 3 5 3 5 2 4 4 1 3 4 5 2
+breast_cancer,37,LinearSVC,3,margin,3 1 2 3 3 4 4 3 3 2 4 4 1 4 2 2 2 2 3 5 3 5 2 4 4 1 3 4 5 2
+breast_cancer,37,LinearSVC,3,receiver_search,3 1 2 3 3 4 3 3 3 3 4 5 2 4 2 1 2 2 3 5 3 5 2 4 4 1 3 4 5 1
+breast_cancer,37,LinearSVC,4,uniform,4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4
+breast_cancer,37,LinearSVC,4,weight_range,4 2 4 4 4 5 5 4 4 3 5 5 2 5 3 3 3 3 4 6 4 6 3 5 5 1 4 5 6 3
+breast_cancer,37,LinearSVC,4,margin,4 2 4 4 4 5 5 4 4 3 5 5 2 5 3 3 3 3 4 6 4 6 3 5 5 1 4 5 6 3
+breast_cancer,37,LinearSVC,4,receiver_search,4 1 4 4 4 5 5 4 4 3 5 5 2 6 3 3 3 3 5 6 4 6 3 5 5 1 3 5 6 3
+breast_cancer,37,LinearSVC,6,uniform,6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6
+breast_cancer,37,LinearSVC,6,weight_range,6 4 6 6 6 7 7 6 6 5 7 7 4 8 5 5 5 5 6 8 6 8 5 7 7 1 6 7 8 6
+breast_cancer,37,LinearSVC,6,margin,6 4 6 6 6 7 7 6 6 5 7 7 4 8 5 5 5 5 6 8 6 8 5 7 7 1 6 7 8 6
+breast_cancer,37,LinearSVC,6,receiver_search,6 4 6 6 6 8 7 7 6 5 7 8 3 8 6 5 5 5 6 8 6 8 5 7 7 1 5 6 8 5
+breast_cancer,53,LogisticRegression,2,uniform,2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2
+breast_cancer,53,LogisticRegression,2,weight_range,2 1 2 2 1 2 2 2 1 1 4 1 3 3 2 3 1 2 1 2 2 3 2 3 2 1 3 2 3 1
+breast_cancer,53,LogisticRegression,2,margin,2 1 2 2 1 2 2 2 1 1 4 1 3 3 2 3 1 2 1 2 2 3 2 3 2 1 3 2 3 1
+breast_cancer,53,LogisticRegression,2,receiver_search,1 1 1 3 1 1 2 2 1 1 4 1 3 4 1 4 2 1 2 3 1 3 1 4 2 1 3 1 4 1
+breast_cancer,53,LogisticRegression,3,uniform,3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3
+breast_cancer,53,LogisticRegression,3,weight_range,3 2 3 3 2 3 3 3 2 2 5 1 4 4 3 4 2 4 2 3 3 4 3 4 4 1 4 3 4 2
+breast_cancer,53,LogisticRegression,3,margin,3 2 3 3 2 3 3 3 2 2 5 1 4 4 3 4 2 4 2 3 3 4 3 4 4 1 4 3 4 2
+breast_cancer,53,LogisticRegression,3,receiver_search,3 2 3 3 1 3 4 3 2 1 5 1 4 5 3 4 2 4 3 3 3 4 3 3 4 1 4 3 4 2
+breast_cancer,53,LogisticRegression,4,uniform,4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4
+breast_cancer,53,LogisticRegression,4,weight_range,4 3 4 4 3 4 4 4 3 3 6 2 5 5 4 5 3 5 3 4 4 5 4 5 5 2 5 4 5 3
+breast_cancer,53,LogisticRegression,4,margin,4 3 4 4 3 4 4 4 3 3 6 2 5 5 4 5 3 5 3 4 4 5 4 5 5 2 5 4 5 3
+breast_cancer,53,LogisticRegression,4,receiver_search,4 3 4 4 3 4 4 4 3 3 6 2 5 5 4 5 3 4 3 5 4 5 4 5 5 3 5 4 4 3
+breast_cancer,53,LogisticRegression,6,uniform,6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6
+breast_cancer,53,LogisticRegression,6,weight_range,6 5 6 6 5 6 6 6 5 5 8 4 7 7 6 7 5 7 5 6 6 7 6 7 7 4 7 6 7 5
+breast_cancer,53,LogisticRegression,6,margin,6 5 6 6 5 6 6 6 5 5 8 4 7 7 6 7 5 7 5 6 6 7 6 7 7 4 7 6 7 5
+breast_cancer,53,LogisticRegression,6,receiver_search,5 5 6 6 5 5 6 6 5 5 7 4 7 7 6 7 6 7 6 6 6 7 6 7 7 5 7 6 8 4
+breast_cancer,53,LinearSVC,2,uniform,2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2
+breast_cancer,53,LinearSVC,2,weight_range,1 1 1 1 1 3 2 3 1 1 4 1 1 3 1 3 3 4 2 2 2 3 1 3 2 2 3 1 3 1
+breast_cancer,53,LinearSVC,2,margin,1 1 1 1 1 3 2 3 1 1 4 1 1 3 1 3 3 4 2 2 2 3 1 3 2 2 3 1 3 1
+breast_cancer,53,LinearSVC,2,receiver_search,1 1 1 1 1 3 1 2 1 2 4 1 1 3 1 2 3 4 2 2 1 3 1 3 3 3 3 2 3 1
+breast_cancer,53,LinearSVC,3,uniform,3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3
+breast_cancer,53,LinearSVC,3,weight_range,1 1 2 1 1 4 3 4 2 2 5 2 3 5 1 4 5 5 3 4 3 4 3 4 3 3 4 3 4 1
+breast_cancer,53,LinearSVC,3,margin,1 1 2 1 1 4 3 4 2 2 5 2 3 5 1 4 5 5 3 4 3 4 3 4 3 3 4 3 4 1
+breast_cancer,53,LinearSVC,3,receiver_search,1 1 2 2 1 4 3 4 2 2 5 2 3 5 2 3 5 5 3 4 3 4 2 4 3 3 4 2 4 2
+breast_cancer,53,LinearSVC,4,uniform,4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4
+breast_cancer,53,LinearSVC,4,weight_range,1 1 3 2 1 5 4 5 3 4 6 4 4 6 2 5 6 6 4 5 4 5 4 5 4 4 5 4 5 3
+breast_cancer,53,LinearSVC,4,margin,1 1 3 2 1 5 4 5 3 4 6 4 4 6 2 5 6 6 4 5 4 5 4 5 4 4 5 4 5 3
+breast_cancer,53,LinearSVC,4,receiver_search,1 1 3 2 1 4 4 5 3 4 6 4 4 6 2 5 6 6 4 5 4 5 4 5 5 4 5 4 5 3
+breast_cancer,53,LinearSVC,6,uniform,6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6
+breast_cancer,53,LinearSVC,6,weight_range,3 2 5 5 3 7 6 7 5 6 8 6 6 8 4 7 8 8 6 7 6 7 6 7 6 6 7 6 7 5
+breast_cancer,53,LinearSVC,6,margin,3 2 5 5 3 7 6 7 5 6 8 6 6 8 4 7 8 8 6 7 6 7 6 7 6 6 7 6 7 5
+breast_cancer,53,LinearSVC,6,receiver_search,3 2 5 5 3 7 6 7 5 6 8 6 6 8 4 6 8 8 7 7 6 8 6 7 6 6 7 6 7 4
+breast_cancer,71,LogisticRegression,2,uniform,2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2
+breast_cancer,71,LogisticRegression,2,weight_range,2 2 1 2 2 2 2 2 1 1 4 1 3 3 1 3 1 1 1 3 3 2 2 3 2 1 3 3 2 1
+breast_cancer,71,LogisticRegression,2,margin,2 2 1 2 2 2 2 2 1 1 4 1 3 3 1 3 1 1 1 3 3 2 2 3 2 1 3 3 2 1
+breast_cancer,71,LogisticRegression,2,receiver_search,2 2 1 2 2 1 2 2 1 1 4 1 3 3 1 3 2 1 2 3 2 2 2 3 2 2 2 2 3 1
+breast_cancer,71,LogisticRegression,3,uniform,3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3
+breast_cancer,71,LogisticRegression,3,weight_range,3 4 2 3 3 3 3 3 2 2 5 1 4 4 2 4 2 1 2 4 4 3 4 4 3 2 4 4 3 2
+breast_cancer,71,LogisticRegression,3,margin,3 4 2 3 3 3 3 3 2 2 5 1 4 4 2 4 2 1 2 4 4 3 4 4 3 2 4 4 3 2
+breast_cancer,71,LogisticRegression,3,receiver_search,3 4 2 3 3 3 3 3 2 2 5 1 5 4 2 4 2 1 2 4 3 4 4 3 3 2 4 4 3 2
+breast_cancer,71,LogisticRegression,4,uniform,4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4
+breast_cancer,71,LogisticRegression,4,weight_range,4 5 3 4 4 4 4 4 3 3 6 1 5 5 3 5 4 1 3 5 5 4 5 5 4 3 5 5 5 3
+breast_cancer,71,LogisticRegression,4,margin,4 5 3 4 4 4 4 4 3 3 6 1 5 5 3 5 4 1 3 5 5 4 5 5 4 3 5 5 5 3
+breast_cancer,71,LogisticRegression,4,receiver_search,4 5 3 4 4 4 4 4 2 3 6 1 6 5 3 5 3 1 3 5 5 5 5 5 4 3 5 5 4 4
+breast_cancer,71,LogisticRegression,6,uniform,6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6
+breast_cancer,71,LogisticRegression,6,weight_range,6 7 6 6 6 6 6 6 5 5 8 1 8 8 5 7 6 2 5 7 7 6 7 7 6 5 7 7 7 5
+breast_cancer,71,LogisticRegression,6,margin,6 7 6 6 6 6 6 6 5 5 8 1 8 8 5 7 6 2 5 7 7 6 7 7 6 5 7 7 7 5
+breast_cancer,71,LogisticRegression,6,receiver_search,6 7 5 6 6 6 6 6 5 5 8 1 7 8 5 7 7 2 5 8 7 6 7 7 6 5 7 7 7 5
+breast_cancer,71,LinearSVC,2,uniform,2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2
+breast_cancer,71,LinearSVC,2,weight_range,1 1 2 1 2 3 1 3 1 1 4 1 3 4 1 1 3 1 1 4 3 2 2 3 1 1 3 2 2 2
+breast_cancer,71,LinearSVC,2,margin,1 1 2 1 2 3 1 3 1 1 4 1 3 4 1 1 3 1 1 4 3 2 2 3 1 1 3 2 2 2
+breast_cancer,71,LinearSVC,2,receiver_search,1 1 2 1 2 3 2 3 1 1 4 1 3 4 1 1 3 1 1 3 3 2 2 4 1 1 3 1 2 2
+breast_cancer,71,LinearSVC,3,uniform,3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3
+breast_cancer,71,LinearSVC,3,weight_range,3 3 3 2 4 4 2 4 2 1 5 1 4 5 1 2 4 1 1 5 5 3 3 5 1 2 4 4 3 3
+breast_cancer,71,LinearSVC,3,margin,3 3 3 2 4 4 2 4 2 1 5 1 4 5 1 2 4 1 1 5 5 3 3 5 1 2 4 4 3 3
+breast_cancer,71,LinearSVC,3,receiver_search,3 3 3 1 4 4 2 4 2 1 5 1 4 5 1 2 4 1 1 5 4 3 4 5 1 2 4 4 4 3
+breast_cancer,71,LinearSVC,4,uniform,4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4
+breast_cancer,71,LinearSVC,4,weight_range,4 4 4 4 5 5 3 5 3 1 7 2 5 6 2 3 5 1 1 6 6 4 4 6 3 3 5 5 4 4
+breast_cancer,71,LinearSVC,4,margin,4 4 4 4 5 5 3 5 3 1 7 2 5 6 2 3 5 1 1 6 6 4 4 6 3 3 5 5 4 4
+breast_cancer,71,LinearSVC,4,receiver_search,4 4 4 4 5 5 3 5 3 1 7 2 5 6 1 3 5 1 1 6 6 5 4 6 3 3 5 5 4 4
+breast_cancer,71,LinearSVC,6,uniform,6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6
+breast_cancer,71,LinearSVC,6,weight_range,6 6 6 6 7 8 5 7 5 3 8 4 7 8 4 5 7 2 3 8 8 6 6 8 5 5 8 7 6 6
+breast_cancer,71,LinearSVC,6,margin,6 6 6 6 7 8 5 7 5 3 8 4 7 8 4 5 7 2 3 8 8 6 6 8 5 5 8 7 6 6
+breast_cancer,71,LinearSVC,6,receiver_search,6 6 6 6 7 7 5 8 5 3 8 4 7 7 4 6 7 3 3 8 8 6 7 7 4 5 8 7 6 6
+dry_bean,11,LogisticRegression,2,uniform,2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2
+dry_bean,11,LogisticRegression,2,weight_range,2 2 2 2 2 2 3 2 1 2 2 1 3 2 1 3
+dry_bean,11,LogisticRegression,2,margin,2 2 2 2 2 2 2 2 1 2 3 1 3 2 1 3
+dry_bean,11,LogisticRegression,2,receiver_search,3 2 2 2 2 1 3 2 1 2 2 3 1 1 2 3
+dry_bean,11,LogisticRegression,3,uniform,3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3
+dry_bean,11,LogisticRegression,3,weight_range,4 3 3 3 3 3 4 3 1 3 3 2 4 3 2 4
+dry_bean,11,LogisticRegression,3,margin,3 3 3 3 3 3 3 3 1 3 4 2 4 3 2 5
+dry_bean,11,LogisticRegression,3,receiver_search,4 3 3 3 2 3 4 3 1 3 4 2 4 3 2 4
+dry_bean,11,LogisticRegression,4,uniform,4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4
+dry_bean,11,LogisticRegression,4,weight_range,5 4 4 4 4 4 5 4 2 4 4 3 5 4 3 5
+dry_bean,11,LogisticRegression,4,margin,4 4 4 4 4 4 4 4 2 4 5 3 5 4 3 6
+dry_bean,11,LogisticRegression,4,receiver_search,4 4 4 5 4 4 4 3 2 4 5 3 5 4 3 6
+dry_bean,11,LogisticRegression,6,uniform,6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6
+dry_bean,11,LogisticRegression,6,weight_range,7 6 6 6 6 6 7 6 4 6 6 5 7 6 5 7
+dry_bean,11,LogisticRegression,6,margin,6 6 6 6 6 6 6 6 4 6 7 5 7 6 5 8
+dry_bean,11,LogisticRegression,6,receiver_search,6 6 6 6 6 6 6 6 4 6 7 5 8 6 5 7
+dry_bean,11,LinearSVC,2,uniform,2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2
+dry_bean,11,LinearSVC,2,weight_range,2 3 2 2 3 2 3 1 1 1 2 1 4 2 2 1
+dry_bean,11,LinearSVC,2,margin,2 4 2 2 2 2 3 1 1 1 2 1 4 2 2 1
+dry_bean,11,LinearSVC,2,receiver_search,2 2 3 4 3 1 2 1 1 2 1 3 1 2 3 1
+dry_bean,11,LinearSVC,3,uniform,3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3
+dry_bean,11,LinearSVC,3,weight_range,3 5 3 3 4 4 4 1 1 1 3 3 5 3 3 2
+dry_bean,11,LinearSVC,3,margin,3 5 3 3 4 4 4 1 1 1 3 2 5 4 3 2
+dry_bean,11,LinearSVC,3,receiver_search,4 4 3 3 5 1 4 2 1 1 3 3 5 4 4 1
+dry_bean,11,LinearSVC,4,uniform,4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4
+dry_bean,11,LinearSVC,4,weight_range,5 6 4 4 5 5 5 2 1 2 4 4 6 4 4 3
+dry_bean,11,LinearSVC,4,margin,4 6 4 4 5 5 5 2 1 2 4 4 6 5 4 3
+dry_bean,11,LinearSVC,4,receiver_search,5 6 3 4 5 5 5 2 1 2 4 3 6 5 4 4
+dry_bean,11,LinearSVC,6,uniform,6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6
+dry_bean,11,LinearSVC,6,weight_range,7 8 6 6 7 7 7 4 2 5 6 6 8 6 6 5
+dry_bean,11,LinearSVC,6,margin,6 8 6 6 7 7 7 4 2 4 6 6 8 7 6 6
+dry_bean,11,LinearSVC,6,receiver_search,7 8 6 6 7 6 7 4 2 4 6 6 8 7 7 5
+dry_bean,23,LogisticRegression,2,uniform,2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2
+dry_bean,23,LogisticRegression,2,weight_range,2 2 2 2 2 2 3 2 1 2 2 1 3 2 1 3
+dry_bean,23,LogisticRegression,2,margin,2 2 2 2 2 2 2 2 1 2 3 1 3 2 1 3
+dry_bean,23,LogisticRegression,2,receiver_search,3 2 1 2 2 1 3 2 1 2 3 3 1 1 2 3
+dry_bean,23,LogisticRegression,3,uniform,3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3
+dry_bean,23,LogisticRegression,3,weight_range,4 3 3 3 3 3 4 3 1 3 3 2 4 3 2 4
+dry_bean,23,LogisticRegression,3,margin,3 3 3 3 3 3 3 3 1 3 4 2 4 3 2 5
+dry_bean,23,LogisticRegression,3,receiver_search,4 3 3 3 2 3 4 3 1 4 3 2 4 3 2 4
+dry_bean,23,LogisticRegression,4,uniform,4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4
+dry_bean,23,LogisticRegression,4,weight_range,5 4 4 4 4 4 5 4 2 4 4 3 5 4 3 5
+dry_bean,23,LogisticRegression,4,margin,4 4 4 4 4 4 4 4 2 4 5 3 5 4 3 6
+dry_bean,23,LogisticRegression,4,receiver_search,4 3 4 4 4 4 4 4 2 5 5 3 5 4 3 6
+dry_bean,23,LogisticRegression,6,uniform,6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6
+dry_bean,23,LogisticRegression,6,weight_range,7 6 6 6 6 6 7 6 4 6 6 5 7 6 5 7
+dry_bean,23,LogisticRegression,6,margin,6 6 6 6 6 6 6 6 4 6 7 5 7 6 5 8
+dry_bean,23,LogisticRegression,6,receiver_search,6 6 6 6 5 6 6 6 4 6 7 5 7 7 6 7
+dry_bean,23,LinearSVC,2,uniform,2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2
+dry_bean,23,LinearSVC,2,weight_range,2 3 2 2 3 3 3 1 1 1 1 1 4 2 2 1
+dry_bean,23,LinearSVC,2,margin,2 4 2 2 2 2 3 1 1 1 1 1 4 3 2 1
+dry_bean,23,LinearSVC,2,receiver_search,2 2 2 2 2 1 2 1 1 1 1 2 5 4 3 1
+dry_bean,23,LinearSVC,3,uniform,3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3
+dry_bean,23,LinearSVC,3,weight_range,4 5 3 3 4 4 4 1 1 1 2 2 5 3 3 3
+dry_bean,23,LinearSVC,3,margin,3 5 3 3 4 4 4 1 1 1 3 2 5 4 3 2
+dry_bean,23,LinearSVC,3,receiver_search,4 4 3 4 3 3 3 3 1 2 2 3 5 2 4 2
+dry_bean,23,LinearSVC,4,uniform,4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4
+dry_bean,23,LinearSVC,4,weight_range,5 6 4 4 5 5 5 3 1 2 3 3 6 4 4 4
+dry_bean,23,LinearSVC,4,margin,4 6 4 4 5 5 5 2 1 2 4 4 6 5 4 3
+dry_bean,23,LinearSVC,4,receiver_search,5 6 4 4 5 5 5 3 1 2 3 3 6 4 4 4
+dry_bean,23,LinearSVC,6,uniform,6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6
+dry_bean,23,LinearSVC,6,weight_range,7 8 6 6 7 7 7 5 2 4 5 6 8 6 6 6
+dry_bean,23,LinearSVC,6,margin,7 8 6 6 7 7 7 4 2 4 6 6 8 7 6 5
+dry_bean,23,LinearSVC,6,receiver_search,6 8 6 6 7 7 7 4 2 4 6 6 8 7 7 5
+dry_bean,37,LogisticRegression,2,uniform,2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2
+dry_bean,37,LogisticRegression,2,weight_range,2 2 2 2 2 2 2 2 1 3 2 1 3 2 1 3
+dry_bean,37,LogisticRegression,2,margin,2 2 2 2 1 2 2 2 1 3 3 1 3 2 1 3
+dry_bean,37,LogisticRegression,2,receiver_search,2 1 1 2 1 3 3 2 1 4 3 2 1 1 2 3
+dry_bean,37,LogisticRegression,3,uniform,3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3
+dry_bean,37,LogisticRegression,3,weight_range,3 3 3 3 3 3 4 3 1 4 3 2 4 3 2 4
+dry_bean,37,LogisticRegression,3,margin,3 3 3 3 3 3 3 3 1 4 4 2 4 3 2 4
+dry_bean,37,LogisticRegression,3,receiver_search,4 3 3 3 2 3 4 3 1 3 4 2 4 3 2 4
+dry_bean,37,LogisticRegression,4,uniform,4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4
+dry_bean,37,LogisticRegression,4,weight_range,4 4 4 4 4 4 5 4 2 5 4 3 5 4 3 5
+dry_bean,37,LogisticRegression,4,margin,4 4 4 4 4 4 4 4 2 5 5 3 5 4 3 5
+dry_bean,37,LogisticRegression,4,receiver_search,4 4 4 3 4 4 4 3 2 5 5 3 6 4 4 5
+dry_bean,37,LogisticRegression,6,uniform,6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6
+dry_bean,37,LogisticRegression,6,weight_range,6 6 6 6 6 6 7 6 4 7 6 5 7 6 5 7
+dry_bean,37,LogisticRegression,6,margin,6 6 6 6 6 6 6 6 4 7 7 5 7 6 5 7
+dry_bean,37,LogisticRegression,6,receiver_search,6 6 6 6 6 6 6 6 4 6 7 5 8 6 5 7
+dry_bean,37,LinearSVC,2,uniform,2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2
+dry_bean,37,LinearSVC,2,weight_range,2 3 2 2 2 2 3 1 1 1 2 1 4 2 2 2
+dry_bean,37,LinearSVC,2,margin,2 4 2 2 2 2 3 1 1 1 2 1 4 2 2 1
+dry_bean,37,LinearSVC,2,receiver_search,2 2 1 2 2 2 3 2 1 1 2 2 4 1 3 2
+dry_bean,37,LinearSVC,3,uniform,3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3
+dry_bean,37,LinearSVC,3,weight_range,3 5 3 3 4 3 4 1 1 2 3 2 5 3 3 3
+dry_bean,37,LinearSVC,3,margin,3 5 3 3 4 3 4 1 1 2 3 2 5 4 3 2
+dry_bean,37,LinearSVC,3,receiver_search,4 3 3 3 5 3 4 1 1 2 3 2 6 4 2 2
+dry_bean,37,LinearSVC,4,uniform,4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4
+dry_bean,37,LinearSVC,4,weight_range,4 6 4 4 5 5 5 2 1 3 4 3 6 4 4 4
+dry_bean,37,LinearSVC,4,margin,4 6 4 4 5 5 5 2 1 3 4 3 6 5 4 3
+dry_bean,37,LinearSVC,4,receiver_search,5 6 4 4 5 5 5 2 1 2 4 4 6 4 4 3
+dry_bean,37,LinearSVC,6,uniform,6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6
+dry_bean,37,LinearSVC,6,weight_range,7 8 6 6 7 7 7 4 2 5 6 5 8 6 6 6
+dry_bean,37,LinearSVC,6,margin,6 8 6 6 7 7 7 4 2 5 6 6 8 7 6 5
+dry_bean,37,LinearSVC,6,receiver_search,6 8 6 7 6 7 7 3 3 5 6 6 8 7 6 5
+dry_bean,53,LogisticRegression,2,uniform,2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2
+dry_bean,53,LogisticRegression,2,weight_range,2 2 2 2 2 2 3 2 1 2 2 1 3 2 1 3
+dry_bean,53,LogisticRegression,2,margin,2 2 2 2 2 2 2 2 1 2 3 1 3 2 1 3
+dry_bean,53,LogisticRegression,2,receiver_search,4 2 1 2 1 1 4 2 1 2 4 2 1 1 2 2
+dry_bean,53,LogisticRegression,3,uniform,3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3
+dry_bean,53,LogisticRegression,3,weight_range,4 3 3 3 3 3 4 3 1 3 3 2 4 3 2 4
+dry_bean,53,LogisticRegression,3,margin,3 3 3 4 3 3 3 3 1 3 4 2 4 3 2 4
+dry_bean,53,LogisticRegression,3,receiver_search,3 3 3 3 2 3 4 3 1 3 4 2 4 3 3 4
+dry_bean,53,LogisticRegression,4,uniform,4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4
+dry_bean,53,LogisticRegression,4,weight_range,5 4 4 4 4 4 5 4 2 4 4 3 5 4 3 5
+dry_bean,53,LogisticRegression,4,margin,4 4 4 5 4 4 4 4 2 4 5 3 5 4 3 5
+dry_bean,53,LogisticRegression,4,receiver_search,4 3 5 4 4 4 4 4 2 4 5 3 5 4 4 5
+dry_bean,53,LogisticRegression,6,uniform,6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6
+dry_bean,53,LogisticRegression,6,weight_range,7 6 6 6 6 6 7 6 4 6 6 5 7 6 5 7
+dry_bean,53,LogisticRegression,6,margin,6 6 6 7 6 6 6 6 4 6 7 5 7 6 5 7
+dry_bean,53,LogisticRegression,6,receiver_search,6 6 6 6 5 6 6 6 5 6 7 5 7 6 6 7
+dry_bean,53,LinearSVC,2,uniform,2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2
+dry_bean,53,LinearSVC,2,weight_range,3 3 2 2 2 2 3 1 1 1 2 1 4 2 2 1
+dry_bean,53,LinearSVC,2,margin,2 4 2 2 2 2 2 1 1 1 2 1 4 3 2 1
+dry_bean,53,LinearSVC,2,receiver_search,3 5 1 3 3 1 3 1 1 1 2 2 1 2 2 1
+dry_bean,53,LinearSVC,3,uniform,3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3
+dry_bean,53,LinearSVC,3,weight_range,4 4 3 3 4 4 4 2 1 1 3 2 5 3 3 2
+dry_bean,53,LinearSVC,3,margin,3 5 3 3 4 3 4 2 1 1 3 2 5 4 3 2
+dry_bean,53,LinearSVC,3,receiver_search,4 4 3 4 3 3 3 1 1 2 3 3 6 4 3 1
+dry_bean,53,LinearSVC,4,uniform,4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4
+dry_bean,53,LinearSVC,4,weight_range,5 6 4 4 5 5 5 3 1 2 4 3 6 4 4 3
+dry_bean,53,LinearSVC,4,margin,4 6 4 4 5 4 5 3 1 2 4 4 6 5 4 3
+dry_bean,53,LinearSVC,4,receiver_search,5 6 4 4 5 5 5 3 1 2 4 3 6 4 4 3
+dry_bean,53,LinearSVC,6,uniform,6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6
+dry_bean,53,LinearSVC,6,weight_range,7 8 6 6 7 7 7 5 2 4 6 6 8 6 6 5
+dry_bean,53,LinearSVC,6,margin,6 8 6 6 7 7 7 5 2 4 6 6 8 7 6 5
+dry_bean,53,LinearSVC,6,receiver_search,6 8 6 6 7 7 7 5 2 4 6 6 8 7 6 5
+dry_bean,71,LogisticRegression,2,uniform,2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2
+dry_bean,71,LogisticRegression,2,weight_range,2 2 2 2 2 2 2 2 1 3 2 1 3 2 1 3
+dry_bean,71,LogisticRegression,2,margin,2 2 2 3 2 2 2 2 1 2 2 1 3 2 1 3
+dry_bean,71,LogisticRegression,2,receiver_search,2 1 1 4 1 3 2 3 1 2 2 2 1 2 2 3
+dry_bean,71,LogisticRegression,3,uniform,3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3
+dry_bean,71,LogisticRegression,3,weight_range,3 3 3 3 3 3 4 3 1 4 3 2 4 3 2 4
+dry_bean,71,LogisticRegression,3,margin,3 3 3 4 3 3 3 3 1 3 4 2 4 3 2 4
+dry_bean,71,LogisticRegression,3,receiver_search,4 3 3 3 2 3 4 3 1 3 3 3 4 3 2 4
+dry_bean,71,LogisticRegression,4,uniform,4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4
+dry_bean,71,LogisticRegression,4,weight_range,4 4 4 4 4 4 5 4 2 5 4 3 5 4 3 5
+dry_bean,71,LogisticRegression,4,margin,4 4 4 5 4 4 4 4 2 4 5 3 5 4 3 5
+dry_bean,71,LogisticRegression,4,receiver_search,4 5 4 5 4 4 4 3 2 4 5 3 5 4 3 5
+dry_bean,71,LogisticRegression,6,uniform,6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6
+dry_bean,71,LogisticRegression,6,weight_range,6 6 6 6 6 6 7 6 4 7 6 5 7 6 5 7
+dry_bean,71,LogisticRegression,6,margin,6 6 6 7 6 6 6 6 4 6 7 5 7 6 5 7
+dry_bean,71,LogisticRegression,6,receiver_search,6 6 6 6 5 6 6 6 4 7 6 5 8 7 5 7
+dry_bean,71,LinearSVC,2,uniform,2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2
+dry_bean,71,LinearSVC,2,weight_range,3 3 2 2 3 2 3 1 1 1 1 1 4 2 2 1
+dry_bean,71,LinearSVC,2,margin,2 4 2 2 2 2 3 1 1 1 1 1 4 3 2 1
+dry_bean,71,LinearSVC,2,receiver_search,3 3 2 4 2 2 2 2 1 1 2 2 1 1 3 1
+dry_bean,71,LinearSVC,3,uniform,3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3
+dry_bean,71,LinearSVC,3,weight_range,4 5 3 3 4 3 4 2 1 2 2 2 5 3 3 2
+dry_bean,71,LinearSVC,3,margin,3 5 3 4 4 3 4 1 1 2 2 2 5 4 3 2
+dry_bean,71,LinearSVC,3,receiver_search,4 4 4 4 3 3 5 3 1 1 2 2 5 2 3 2
+dry_bean,71,LinearSVC,4,uniform,4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4
+dry_bean,71,LinearSVC,4,weight_range,5 6 4 4 5 4 5 3 1 3 3 3 6 4 4 4
+dry_bean,71,LinearSVC,4,margin,5 6 4 5 5 4 5 2 1 3 3 3 6 5 4 3
+dry_bean,71,LinearSVC,4,receiver_search,5 6 4 5 5 5 5 3 1 2 3 3 6 4 4 3
+dry_bean,71,LinearSVC,6,uniform,6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6
+dry_bean,71,LinearSVC,6,weight_range,7 8 6 7 7 6 7 5 2 5 5 5 8 6 6 6
+dry_bean,71,LinearSVC,6,margin,7 8 6 7 7 7 7 4 2 5 5 5 8 7 6 5
+dry_bean,71,LinearSVC,6,receiver_search,6 8 6 7 7 7 7 3 2 5 6 5 8 7 6 6
