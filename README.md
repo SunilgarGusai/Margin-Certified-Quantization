@@ -30,6 +30,13 @@ A reconstructed class wins throughout the cell when every pairwise score gap exc
 
 [Research figure](figures/receiver_certificate.png) · [Complete result tables](results/)
 
+## Additional result summaries
+
+- [Quantization dataset summary](results/quantization_dataset_summary.csv)
+- [Quantization paired payload](results/quantization_paired_payload.csv)
+
+Regenerate these summaries from the included result tables by running summarize_results.py.
+
 ## Data and environment
 
 Scikit-learn Digits, Wine and Breast Cancer datasets; [UCI Dry Bean](https://doi.org/10.24432/C50S4B). Acquisition is implemented in run.py; raw archives are not included.
@@ -67,7 +74,7 @@ Compared with fixed eight-bit accounting. No measured network latency or energy.
 
 ## Citation
 
-Cite the repository and exact commit used. [CITATION.cff](CITATION.cff) identifies the software repository contact, not the author list of a research publication. Bibliographic sources are listed in [references.json](docs/references.json).
+Cite the repository and exact commit used. [CITATION.cff](CITATION.cff) records the research companion citation and author order. Bibliographic sources are listed in [references.json](docs/references.json).
 
 ## Contact
 

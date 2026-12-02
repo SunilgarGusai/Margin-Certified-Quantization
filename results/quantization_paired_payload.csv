@@ -1,0 +1,5 @@
+baseline,metric,lower,equal,higher,mean_difference
+uniform,relative_payload,40,0,0,-0.035863658244761586
+uniform,byte_padded_ratio,40,0,0,-0.046505627189521836
+weight_range,relative_payload,18,14,8,-0.0006267187612445935
+weight_range,byte_padded_ratio,18,14,8,-0.0007337022993830933
