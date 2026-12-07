@@ -72,13 +72,28 @@ The checksum verifier checks the distributed snapshot before experiments modify 
 
 Compared with fixed eight-bit accounting. No measured network latency or energy. Range validity is required; mathematical certification is in exact arithmetic, not formally verified floating-point interval arithmetic. Weight-range allocation is competitive.
 
+## Authors
+
+**Associated manuscript:** Certified Progressive Feature Transmission for Communication-Efficient Edge Inference (prepared for INDIACom 2027).
+
+1. **Mahadityasinh Sarvaiya** — corresponding author
+2. **Sunilgar Gusai**
+3. **Vivek Gondalia**
+4. **Tirth Bhadesiya**
+5. **Tejas Chauhan**
+6. **Hardik Chavda**
+
+Affiliations: Faculty of Computer Applications, Marwadi University, Rajkot, India; Mahadityasinh Sarvaiya — Department of Mathematics, Marwadi University, Rajkot, India.
+
 ## Citation
 
 Cite the repository and exact commit used. [CITATION.cff](CITATION.cff) records the research companion citation and author order. Bibliographic sources are listed in [references.json](docs/references.json).
 
 ## Contact
 
-Sunilgar Gusai — Marwadi University, Rajkot, India. Research correspondence: dr.sunilgargusai@gmail.com.
+Manuscript corresponding author: Mahadityasinh Sarvaiya.
+
+Repository maintainer: Sunilgar Gusai — Marwadi University, Rajkot, India. Research correspondence: dr.sunilgargusai@gmail.com.
 
 ## Access and reuse
 
